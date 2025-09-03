@@ -1,0 +1,2212 @@
+[
+    {
+        "query_id": "65d1350f1930410b13000038",
+        "original_query": "Can Rozanolixizumab be used for treatment of multiple sclerosis?",
+        "expanded_queries": [
+            {
+                "query": "Is Rozanolixizumab an effective therapy for multiple sclerosis?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can Rozanolixizumab be used for treatment of relapsing multiple sclerosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can Rozanolixizumab be used for managing relapsing forms of multiple sclerosis, considering its mechanism of action?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Can Rozanolixizumab be used for management of MS?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f77701c4010b4d78000030",
+        "original_query": "Are FOLFIRINOX plus Bevacizumab the preferred therapy for left-sided RAS wild type advanced colorectal cancer with aggressive clinical presentation?",
+        "expanded_queries": [
+            {
+                "query": "For patients with left-sided RAS wild-type advanced colorectal cancer exhibiting an aggressive phenotype, what is the role of FOLFIRINOX plus Bevacizumab in first-line treatment, and how does it compare to alternative targeted therapies?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Are FOLFIRINOX plus Bevacizumab the preferred therapy for left-sided RAS wild type advanced colorectal cancer with aggressive clinical presentation and HER2 negativity?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Is FOLFOXIRI with Bevacizumab the preferred first-line treatment for unresectable, left-sided, KRAS wild-type advanced colorectal cancer with aggressive clinical presentation, particularly in cases with high Ki-67 expression?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is FOLFOXIRI with Bevacizumab the standard of care for left-sided KRAS wild-type unresectable colorectal adenocarcinoma demonstrating a high tumor burden and rapid growth?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66097092fdcbea915f000010",
+        "original_query": "Amyloid-β is associated with what diseases?",
+        "expanded_queries": [
+            {
+                "query": "What neurodegenerative disorders are associated with amyloid-beta protein and its accumulation?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What diseases are linked to amyloid-beta peptide deposition and aggregation?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What conditions are associated with amyloid-beta protein accumulation, specifically in the brain?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Which diseases exhibit amyloid-beta peptide aggregation, and what are their associated neuropathological hallmarks?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "660c0071fdcbea915f00002b",
+        "original_query": "Which tick genus is the vector for Lyme disease?",
+        "expanded_queries": [
+            {
+                "query": "Which Ixodes tick genera are identified as primary vectors for Borrelia burgdorferi in human Lyme disease?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.9
+            },
+            {
+                "query": "What tick genera, including Ixodes species, are implicated as vectors for Borrelia burgdorferi infection in humans?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What tick genera are implicated as transmitters of Borrelia burgdorferi in humans?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What tick genera are implicated as vectors for Borrelia burgdorferi infection in humans, specifically regarding neurological manifestations?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "660c44f7fdcbea915f000033",
+        "original_query": "Can lactate levels predict mortality in paediatric sepsis?",
+        "expanded_queries": [
+            {
+                "query": "Can serum lactate predict mortality in pediatric sepsis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can serum lactate predict mortality in pediatric septicemia, particularly in cases of septic shock and impaired perfusion?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is blood lactate concentration a predictor of death in pediatric septicemia?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can lactate levels predict mortality in paediatric sepsis and shock?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65d136f41930410b1300003d",
+        "original_query": "What is the use of fezolinetant?",
+        "expanded_queries": [
+            {
+                "query": "What is the therapeutic efficacy of fezolinetant, a neurokinin-3 receptor antagonist, for menopausal hot flashes?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the use of fezolinetant for treating postmenopausal vasomotor symptoms?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the therapeutic utility of fezolinetant in managing postmenopausal symptoms?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the use of fezolinetant in the context of menopause and vasomotor symptoms?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f7764fc4010b4d7800002f",
+        "original_query": "Which gene mutations confer acquired resistance to anti-EGFR therapy in advance colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Identify genetic changes causing acquired non-responsiveness to epidermal growth factor receptor inhibitors in metastatic colorectal adenocarcinoma.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Identify genetic alterations leading to secondary resistance to EGFR inhibitors in advanced colorectal adenocarcinoma, such as novel mutations in MET or HER2 amplification.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What genomic drivers of acquired resistance emerge during anti-EGFR therapy for advanced colorectal cancer, and how do they impact patient outcomes?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What genetic alterations lead to secondary resistance against anti-EGFR treatment in advanced colon cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66080f4cfdcbea915f000004",
+        "original_query": "List the methods for pectus excavatum repair?",
+        "expanded_queries": [
+            {
+                "query": "Compare surgical techniques for funnel chest correction, including Nuss and Ravitch procedures, and their associated complication rates and recovery profiles?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Compare surgical techniques for funnel chest correction, including Nuss and Ravitch procedures, and their outcomes on sternal depression?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Compare surgical techniques for funnel chest correction, including Nuss and Ravitch procedures, and their impact on patient quality of life?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Compare surgical techniques for funnel chest correction, including Nuss and Ravitch procedures, focusing on minimally invasive and open chest wall repair?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "660d27e3fdcbea915f000039",
+        "original_query": "Impact of pollution on asthma.",
+        "expanded_queries": [
+            {
+                "query": "Impact of particulate matter pollution on childhood asthma exacerbations and respiratory symptoms.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Impact of PM2.5 pollution on pediatric respiratory diseases, including asthma exacerbations.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Impact of particulate matter pollution on childhood asthma exacerbations and associated immune responses.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Influence of airborne particulate matter on juvenile allergic airway inflammation.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "660c3591fdcbea915f000031",
+        "original_query": "Do elevated levels of procalcitonin help in diagnosing paediatric sepsis?",
+        "expanded_queries": [
+            {
+                "query": "Evaluate the diagnostic value of elevated procalcitonin in pediatric sepsis and related SIRS, assessing its predictive accuracy, impact on antimicrobial stewardship, and comparison with pro-adrenomedullin for guiding therapy, including its role in monitoring treatment response and predicting outcomes, with a focus on differentiating sepsis from systemic inflammatory response syndrome, particularly in neonates and infants.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the diagnostic utility of elevated procalcitonin in pediatric sepsis and related SIRS, assessing its predictive accuracy, influence on antibiotic stewardship, and comparison with pro-adrenomedullin for guiding therapy, including its role in monitoring treatment response and predicting outcomes, with a focus on differentiating sepsis from systemic inflammatory response syndrome, and its role in pediatric critical care settings?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the diagnostic utility of elevated procalcitonin in pediatric sepsis and related SIRS, assessing its predictive accuracy, influence on antibiotic stewardship, and comparison with pro-adrenomedullin for guiding therapy, including its role in monitoring treatment response and predicting outcomes, with a focus on differentiating sepsis from systemic inflammatory response syndrome, considering different pediatric age groups and common co-infections?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the diagnostic utility of elevated procalcitonin in pediatric sepsis and related SIRS, assessing its predictive accuracy, influence on antibiotic stewardship, and comparison with pro-adrenomedullin for guiding therapy, including its role in monitoring treatment response and predicting outcomes, with a focus on differentiating sepsis from systemic inflammatory response syndrome, and its correlation with inflammatory markers like C-reactive protein?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd7981930410b13000022",
+        "original_query": "What is the mechanism of action of Zilebesiran?",
+        "expanded_queries": [
+            {
+                "query": "What is the therapeutic mechanism of Zilebesiran, an siRNA, in post-transcriptional gene regulation?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the mechanism of action of Zilebesiran as a small interfering RNA (siRNA) therapeutic?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the mechanism of action of Zilebesiran in targeting RNA?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the mechanism of action of Zilebesiran and its impact on gene silencing?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f77ac9c4010b4d7800003c",
+        "original_query": "Why does inflammatory bowel disease predispose to colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "How does sustained inflammation in inflammatory bowel disease, particularly ulcerative colitis, lead to dysplasia and subsequent colorectal carcinoma?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "How does inflammatory bowel disease, such as ulcerative colitis or Crohn's disease, increase the predisposition to colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Why does inflammatory bowel disease predispose to colorectal cancer, and what is the role of chronic inflammation in this process?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the mechanisms by which inflammatory bowel disease predisposes to colorectal cancer, considering genetic and environmental factors?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66088ffafdcbea915f00000f",
+        "original_query": "In what part of the body would a periprosthetic infection occur?",
+        "expanded_queries": [
+            {
+                "query": "Which specific body part is susceptible to infection in the vicinity of a prosthetic implant?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "In which specific anatomical site can an infection around a joint prosthesis manifest, and what are the risk factors involved?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "In what bodily area can an infection around an artificial joint occur?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "In which anatomical region can a prosthesis-associated infection develop, encompassing specific joint articulations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f86b3ac4010b4d78000058",
+        "original_query": "What is the estimated impact of social determinants of health on health outcomes?",
+        "expanded_queries": [
+            {
+                "query": "What is the estimated impact of social determinants of health, such as access to specialized medical care and preventative health services, on population health outcomes and the morbidity patterns observed in disease progression?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the estimated influence of social determinants of health, including broader categories like socioeconomic status and environmental exposures, such as access to specialized medical care, on population health metrics and disease progression?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the estimated influence of social determinants of health, such as access to specialized medical care, on population health metrics, disease progression, and patient adherence to treatment plans?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What is the estimated impact of socioeconomic factors and environmental conditions, such as healthcare accessibility and quality of life, on public health indicators and illness trajectory?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660c49f4fdcbea915f000034",
+        "original_query": "Should corticosteroids be considered as adjunctive therapy in paediatric sepsis management?",
+        "expanded_queries": [
+            {
+                "query": "Should corticosteroids be considered as adjunctive therapy in pediatric sepsis management with shock?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Should corticosteroids be considered as adjunctive therapy in pediatric severe sepsis management?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Should glucocorticoids be considered as adjunctive therapy in pediatric sepsis management?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should corticosteroids be considered as adjunctive therapy in pediatric sepsis management and associated organ dysfunction?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "65cfdc561930410b13000026",
+        "original_query": "JYNNEOS vaccine is protective against which diseases?",
+        "expanded_queries": [
+            {
+                "query": "JYNNEOS vaccine is protective against which specific orthopoxviruses, including monkeypox virus and vaccinia virus, and what other poxviruses are targeted by this vaccine?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "JYNNEOS vaccine confers immunity against which specific orthopoxviruses, including monkeypox virus and vaccinia virus, and what are the prophylactic benefits against variola virus?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "JYNNEOS vaccine is protective against which specific orthopoxviruses, including monkeypox virus and vaccinia virus, and what is its efficacy against cowpox virus?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "JYNNEOS vaccine provides immunity against which specific orthopoxviruses, such as monkeypox virus and vaccinia virus?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f7798dc4010b4d78000038",
+        "original_query": "What is the optimal antiemetic treatment for FOLFIRINOX chemotherapy?",
+        "expanded_queries": [
+            {
+                "query": "What is the best antiemetic therapy for FOLFIRINOX chemotherapy, considering chemotherapy-induced nausea and vomiting (CINV)?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the most effective antiemetic regimen for FOLFIRINOX treatment?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the optimal anti-nausea treatment for FOLFIRINOX chemotherapy?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the optimal antiemetic approach for FOLFIRINOX chemotherapy, managing both anticipatory and delayed emesis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f857b0c4010b4d7800004f",
+        "original_query": "Please list the symptoms of Havana syndrome",
+        "expanded_queries": [
+            {
+                "query": "List the specific neurological symptoms of Havana syndrome, a type of unexplained medical condition.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Enumerate the clinical signs and symptoms associated with Havana syndrome.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the manifestations of Havana syndrome, detailing its sensory phenomena and impact on cognitive function?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Please list the symptoms of Havana syndrome, including neurological deficits.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "660c0a85fdcbea915f000030",
+        "original_query": "What are common complications of prematurity for babies?",
+        "expanded_queries": [
+            {
+                "query": "What are frequent adverse outcomes of preterm birth in infants, focusing on necrotizing enterocolitis and retinopathy of prematurity?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are common complications of prematurity for babies, including neurological and gastrointestinal issues?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are common complications of prematurity for babies, specifically respiratory distress syndrome?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are frequent adverse outcomes of preterm birth in infants?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d145651930410b13000042",
+        "original_query": "What disease was studied in the ANGEL-ASPECT trial?",
+        "expanded_queries": [
+            {
+                "query": "What acute ischemic stroke and its therapeutic interventions were evaluated in the ANGEL-ASPECT trial?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What medical condition was studied in the ANGEL-ASPECT trial?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What cerebrovascular disease was studied in the ANGEL-ASPECT trial?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What pathology was investigated in the ANGEL-ASPECT trial?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f773cdc4010b4d78000026",
+        "original_query": "Why is the clinical benefit of EGFR inhibitors different in right and left colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "What accounts for the differential clinical response to anti-EGFR therapies between right-sided and left-sided colorectal tumors, particularly in the context of KRAS and NRAS gene alterations?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What explains the disparate clinical outcomes of anti-EGFR agents in right versus left colorectal carcinoma, particularly with regard to RAS pathway mutations and subsequent treatment resistance?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Why is the therapeutic efficacy of epidermal growth factor receptor blockers distinct in right and left colorectal adenocarcinoma, specifically concerning RAS mutational status?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Why is the clinical benefit of EGFR inhibitors different in right and left colorectal cancer, specifically concerning RAS mutational status and HER2 amplification?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660712a1fdcbea915f000003",
+        "original_query": "Can Connexin hemi channels be used for drug delivery?",
+        "expanded_queries": [
+            {
+                "query": "Are connexin connexons viable for targeted therapeutic agent delivery systems?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Can connexin channels (including hemi channels) be used for drug delivery?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "Can Connexin hemi channels be used for targeted drug delivery?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can Connexin hemi channels be used for drug delivery across cell membranes?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "660c02e1fdcbea915f00002c",
+        "original_query": "Pasteurization kills Mycobacterium tuberculosis from infected cattle.",
+        "expanded_queries": [
+            {
+                "query": "Pasteurization kills Mycobacterium tuberculosis, a species of mycobacteria, from infected cattle.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Thermal processing eradicates Mycobacterium bovis in infected livestock.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "Heat treatment eliminates Mycobacterium tuberculosis in bovine tuberculosis.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.3
+            },
+            {
+                "query": "Pasteurization effectiveness against Mycobacterium tuberculosis in infected cattle milk.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 7.5
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd3961930410b1300001f",
+        "original_query": "TAK-994 is developed for which disease?",
+        "expanded_queries": [
+            {
+                "query": "What disease is TAK-994 intended for?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What specific disorder is TAK-994 designed to treat?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What medical indication is TAK-994 designed to treat?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What pathological state is TAK-994 indicated for?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099b20fdcbea915f000021",
+        "original_query": "Is high blood pressure a clinical biomarker of response to Bevacizumab in advanced colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Can elevated blood pressure predict response to Bevacizumab in metastatic colorectal carcinoma patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can pre-treatment hypertension predict response to Bevacizumab in metastatic colorectal carcinoma patients?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Does arterial hypertension correlate with efficacy of Bevacizumab in advanced metastatic colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Can hypertension serve as a predictive biomarker for Bevacizumab efficacy in metastatic colorectal carcinoma, considering angiogenesis inhibition?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "66088cccfdcbea915f00000b",
+        "original_query": "What is the significance of Acute pancreatitis-induced splanchnic vein thrombosis",
+        "expanded_queries": [
+            {
+                "query": "What is the significance of Acute pancreatitis-induced splanchnic vein thrombosis and its association with portal hypertension",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the significance of Acute pancreatitis-induced splanchnic vein thrombosis in relation to mesenteric ischemia and organ failure",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the prognostic impact of acute pancreatic disease causing thrombosis in the splanchnic veins",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the significance of Acute pancreatitis-induced splanchnic vein thrombosis and its impact on gastrointestinal blood flow",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "660d6cc3fdcbea915f00003d",
+        "original_query": "Is gout a very common inflammatory arthritis, which is caused by hyperbilirubinemia?",
+        "expanded_queries": [
+            {
+                "query": "Is gout a common inflammatory joint disease, a form of crystal arthropathy, which is primarily caused by hyperbilirubinemia?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is gout a common inflammatory arthropathy, a type of crystal-induced arthritis, which is caused by hyperbilirubinemia?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is gout a frequent inflammatory joint disorder, primarily caused by hyperbilirubinemia?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is gout a prevalent inflammatory arthropathy, linked to purine metabolism disorders and caused by hyperbilirubinemia?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65cfce461930410b1300001a",
+        "original_query": "What receptors are targeted by Retatrutide?",
+        "expanded_queries": [
+            {
+                "query": "What GLP-1 and GIP receptors are activated by Retatrutide, and what are their downstream effects?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What specific G protein-coupled receptors are activated by Retatrutide?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What receptors are targeted by Retatrutide in the context of obesity treatment?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What receptors are targeted by Retatrutide for metabolic regulation?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f77919c4010b4d78000036",
+        "original_query": "What is the mechanism by which the microbiota module the effectiveness of chemotherapy?",
+        "expanded_queries": [
+            {
+                "query": "How do gut commensals, through their metabolic products, influence the effectiveness of cytotoxic antineoplastic chemotherapy drugs, impacting host immune responses?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "What is the mechanism by which commensal gut bacteria modulate the efficacy of antineoplastic chemotherapy drugs, considering metabolic pathways and host immune response?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What is the mechanism by which commensal gut bacteria modulate the efficacy of antineoplastic chemotherapy drugs, particularly irinotecan?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the mechanism by which commensal gut bacteria modulate the efficacy of antineoplastic chemotherapy drugs, exploring immune system interactions and drug pharmacokinetics?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "660a8fc4fdcbea915f000027",
+        "original_query": "What is Tagraxofusp?",
+        "expanded_queries": [
+            {
+                "query": "What are the therapeutic indications for Tagraxofusp?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is Tagraxofusp, an IL-3 fusion protein, and its clinical applications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is Tagraxofusp and its mechanism of action?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is Tagraxofusp used for in medicine?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660d6f0cfdcbea915f00003e",
+        "original_query": "What is the epidemiology of breast cancer in men?",
+        "expanded_queries": [
+            {
+                "query": "What are the incidence patterns of male breast cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the epidemiological trends of male breast tumors?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What are the epidemiological patterns of male breast neoplasms, specifically focusing on hormone receptor status?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "What are the epidemiological patterns of male breast neoplasms, including genetic predispositions and risk factors?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.3
+            }
+        ]
+    },
+    {
+        "query_id": "65cfdaae1930410b13000025",
+        "original_query": "What disease can be treatment with Bulevirtide?",
+        "expanded_queries": [
+            {
+                "query": "Which viral liver diseases, particularly Hepatitis D, are effectively treated by Bulevirtide?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What disease can be treated with Bulevirtide, specifically Hepatitis D?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the therapeutic uses of Bulevirtide in chronic viral hepatitis?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What condition is managed by Bulevirtide?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f7785dc4010b4d78000033",
+        "original_query": "Which initial chemotherapy regimen is the most appropriate in Total Neoadjuvant Therapy (TNT) for locally advanced rectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "What is the best first-line chemotherapy combination for Total Neoadjuvant Therapy (TNT) in locally advanced rectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the preferred upfront chemotherapy regimen in Total Neoadjuvant Therapy (TNT) for locally advanced rectal cancer, especially for achieving pathological complete response?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What initial chemotherapy strategies are favored in Total Neoadjuvant Therapy (TNT) for locally advanced rectal cancer, focusing on tumor downstaging?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the most appropriate initial chemotherapy regimen in Total Neoadjuvant Therapy (TNT) for locally advanced rectal cancer patients, considering response prediction?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "66088d66fdcbea915f00000c",
+        "original_query": "In what part of the cell would a SNARE Soluble N-ethylmaleimide-sensitive factor attachment protein receptors (SNAREs) be found",
+        "expanded_queries": [
+            {
+                "query": "What subcellular region hosts SNAREs (Soluble N-ethylmaleimide-sensitive factor attachment protein receptors) predominantly",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What cellular locale predominantly houses SNAREs (Soluble N-ethylmaleimide-sensitive factor attachment protein receptors) and their function in protein transport",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "In which cellular locale are SNAREs, Soluble N-ethylmaleimide-sensitive factor attachment protein receptors, generally situated",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "In which cellular compartment are SNAREs, Soluble N-ethylmaleimide-sensitive factor attachment protein receptors, typically located in relation to membrane trafficking",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "660c0895fdcbea915f00002f",
+        "original_query": "Relevance of tumoral microbiome.",
+        "expanded_queries": [
+            {
+                "query": "Relevance of tumoral microbiome in cancer progression.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Relevance of tumoral microbiome and its impact on immunotherapy response.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Significance of tumor-associated microbiota.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Interactions between tumoral microbiome and host immunity.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cf6ae91930410b13000007",
+        "original_query": "What disease is treated with Teplizumab?",
+        "expanded_queries": [
+            {
+                "query": "What specific autoimmune endocrine disorder of the pancreatic islet cells, such as type 1 diabetes or Latent Autoimmune Diabetes in Adults (LADA), is indicated for Teplizumab therapy?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "What specific autoimmune pancreatic islet condition, such as new-onset type 1 diabetes or Latent Autoimmune Diabetes in Adults (LADA), is indicated for Teplizumab intervention?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What specific autoimmune pancreatic islet disorder, like recent-onset autoimmune diabetes, especially those with detectable autoantibodies, is indicated for Teplizumab therapy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What specific autoimmune pancreatic islet disorder, like recent-onset autoimmune diabetes, and its impact on insulin secretion is indicated for Teplizumab therapy?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f7778fc4010b4d78000031",
+        "original_query": "Is Trifluridine/Tipiracil a preferential treatment over Regorafenib in elderly colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "In elderly individuals with refractory metastatic colorectal cancer, what is the comparative efficacy and safety profile of Trifluridine/Tipiracil versus Regorafenib?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "What is the preferred treatment of Trifluridine/Tipiracil versus Regorafenib in geriatric patients diagnosed with metastatic colorectal carcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "For elderly patients with stage IV colorectal cancer, is Trifluridine/Tipiracil a more effective treatment option than Regorafenib, particularly regarding progression-free survival?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is Lonsurf a preferred therapy compared to Stivarga for elderly patients with advanced colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "66088bbafdcbea915f00000a",
+        "original_query": "What is the function of Diphthamide?",
+        "expanded_queries": [
+            {
+                "query": "",
+                "strategy": "original query",
+                "relevance_score": 10.0
+            },
+            {
+                "query": "",
+                "strategy": "combination generation",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "",
+                "strategy": "combination generation",
+                "relevance_score": 8.6
+            },
+            {
+                "query": "",
+                "strategy": "synonym replacement",
+                "relevance_score": 8.2
+            }
+        ]
+    },
+    {
+        "query_id": "660d6a97fdcbea915f00003c",
+        "original_query": "Without immunization, rabies is a lethal disease.",
+        "expanded_queries": [
+            {
+                "query": "Without rabies vaccination, this lyssavirus infection leads to a fatal neurological disorder.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Without immunization, rabies, a lyssavirus infection, is a lethal disease.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Without immunization, rabies is a lethal disease, a zoonotic viral encephalitis.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Without immunization, rabies is a lethal disease transmitted by animal bites.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cfaf7e1930410b13000016",
+        "original_query": "What is the target of Divarasib?",
+        "expanded_queries": [
+            {
+                "query": "What is the primary molecular target of Divarasib in KRAS G12C mutated cancers?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the principal biochemical target of Divarasib in KRAS G12D mutated cancers and its impact on tumor growth?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the main biochemical target of Divarasib in KRAS mutated cancers?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the principal cellular target of Divarasib within KRAS-altered malignancies?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f77a71c4010b4d7800003b",
+        "original_query": "What is the appropriate treatment in HER2Neu amplificated refractory advanced colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "What are the optimal treatment strategies for HER2-positive refractory metastatic colorectal adenocarcinoma patients, considering molecular profiling and resistance mechanisms?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the preferred therapeutic options for HER2-amplified refractory metastatic adenocarcinoma of the colon and rectum patients?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the optimal treatment strategies for HER2-positive refractory metastatic colorectal adenocarcinoma patients, focusing on trastuzumab deruxtecan?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the optimal treatment strategies for HER2-positive refractory metastatic colorectal adenocarcinoma patients, including targeted therapies and immunotherapy?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "66088f67fdcbea915f00000e",
+        "original_query": "What is a basket trial?",
+        "expanded_queries": [
+            {
+                "query": "What is a basket trial evaluating treatment efficacy across different tumor types with a common molecular alteration?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is a clinical trial design with multiple indications for a single drug?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is a basket trial in oncology with biomarker stratification?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.4
+            },
+            {
+                "query": "What are the criteria for patient selection in basket clinical trials for novel targeted therapies?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "660d2d6afdcbea915f00003b",
+        "original_query": "What are atypical symptoms of gluten allergy?",
+        "expanded_queries": [
+            {
+                "query": "What are uncommon presentations of non-celiac gluten sensitivity, including extragastrointestinal manifestations like dermatological or neurological symptoms?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are rare clinical manifestations of non-celiac gluten sensitivity, including extragastrointestinal symptoms such as cognitive impairment or joint pain?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are uncommon presentations of non-celiac gluten sensitivity, including extragastrointestinal manifestations and their impact on immunological markers?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What are uncommon presentations of non-celiac gluten sensitivity, including extragastrointestinal manifestations and their association with autoimmune comorbidities?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d136081930410b1300003a",
+        "original_query": "Is transdermal glyceryl trinitrate effective for stroke?",
+        "expanded_queries": [
+            {
+                "query": "What is the effectiveness of transdermal nitroglycerin for cerebrovascular accidents?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Efficacy of transdermal nitroglycerin for hemorragic stroke management.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is transdermal glyceryl trinitrate effective for acute ischemic stroke?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does topical glyceryl trinitrate show efficacy in stroke treatment?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f7794dc4010b4d78000037",
+        "original_query": "What is the mechanism by which the microbiota modulates the effectiveness of immunotherapy?",
+        "expanded_queries": [
+            {
+                "query": "What are the signaling cascades and metabolic products involved in how gut microbial communities influence anti-tumor immune responses and the clinical efficacy of immunotherapy agents?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "What are the molecular pathways by which gut microbiome composition impacts anti-tumor immune responses and immunotherapy effectiveness, particularly regarding immune checkpoint inhibitors?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the molecular pathways, including metabolic crosstalk, by which gut microbiome composition impacts anti-tumor immune responses and immunotherapy effectiveness?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the molecular pathways by which gut microbiome composition impacts anti-tumor immune responses, including cytokine production, and immunotherapy effectiveness in solid tumors?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "660a912dfdcbea915f000028",
+        "original_query": "What is the results of diphthamide deficiency?",
+        "expanded_queries": [
+            {
+                "query": "What are the consequences of diphthamide deficiency?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the clinical outcomes of diphthamide deficiency?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the downstream effects of diphthamide deficiency in eukaryotic cells?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are the cellular effects of diphthamide deficiency?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "660c06b8fdcbea915f00002e",
+        "original_query": "What is the cause of Sydenham's chorea?",
+        "expanded_queries": [
+            {
+                "query": "What is the etiology of Sydenham's chorea, a manifestation of choreiform movement disorders, and its association with Group A Streptococcus infections, including post-infectious autoimmunity, with a focus on pediatric autoimmune neuroinflammation and autoantibodies targeting basal ganglia neurons?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What is the cause of Sydenham's chorea, a subtype of choreiform movement disorders, and its association with group A Streptococcus infections, including post-infectious autoimmunity, specifically focusing on the basal ganglia and streptococcal antigen mimicry?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the cause of Sydenham's chorea, a subtype of choreiform movement disorders, and its association with group A Streptococcus infections, including post-infectious autoimmunity, and what are the underlying neuroinflammatory pathways involved?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the etiology of Sydenham's chorea, a type of dyskinesia and movement disorder, and its association with group A Streptococcus infections, including post-infectious autoimmunity and potential pediatric rheumatic manifestations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65d375011930410b1300004a",
+        "original_query": "What are active ingredients of Xultophy pill?",
+        "expanded_queries": [
+            {
+                "query": "What are the primary active pharmaceutical ingredients of the Xultophy formulation and their clinical indications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the active ingredients of Xultophy pill and their mechanisms of action?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the active ingredients of Xultophy pill and their specific dosages?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the pharmacologically active constituents of Xultophy tablet?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f775e8c4010b4d7800002d",
+        "original_query": "Should UGT1A1 alteration be routinely determined in colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Is routine genetic testing for UGT1A1 polymorphisms advisable in individuals with colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should UGT1A1 alteration be routinely determined in colorectal cancer patients for irinotecan therapy response?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should UGT1A1 functional variants be routinely determined in colorectal cancer patients for predicting drug toxicity?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should UGT1A1 gene variants be routinely determined in colon cancer patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66088b42fdcbea915f000009",
+        "original_query": "Please list sources of orthobiologics",
+        "expanded_queries": [
+            {
+                "query": "Identify suppliers of orthopedic regenerative agents, such as bone marrow aspirate concentrate, PRP, and mesenchymal stem cells",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Enumerate origins of orthopedic biologics, such as autologous stem cells and platelet-rich plasma",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "Please list sources of orthopedic biological treatments, including stem cells, PRP, and other cellular therapies",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "Please list sources of musculoskeletal regenerative therapies, including stem cells and PRP",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f84eadc4010b4d7800004c",
+        "original_query": "Are advanced directives an expression of the patient's wishes for future care in case they become cognitively impaired or find themselves in critical condition?",
+        "expanded_queries": [
+            {
+                "query": "Do advance directives represent a patient's preferences for medical treatment, including palliative care options, when they lose decision-making capacity or are in a life-threatening state, such as during a medical emergency?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Do executed advance directives, like a durable power of attorney for healthcare, articulate a patient's wishes for medical interventions, encompassing comfort measures and palliative care, when facing decisional impairment or a critical health crisis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Do advance directives represent a patient's preferences for medical treatment, including palliative care options and pain management, when they lose decision-making capacity or are in a life-threatening state?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Do advance directives represent a patient's preferences for medical treatment, including palliative care options like hospice, when they lose decision-making capacity or are in a life-threatening state?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cf69541930410b13000006",
+        "original_query": "Which drugs were tested in the CodeBreaK 300 clinical trial?",
+        "expanded_queries": [
+            {
+                "query": "What pharmaceutical agents targeting KRAS mutations were evaluated in the CodeBreaK 300 clinical trial?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What pharmaceutical agents were evaluated in the CodeBreaK 300 clinical trial for non-small cell lung cancer?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What novel therapeutic drugs and investigational compounds were evaluated in the CodeBreaK 300 clinical trial for oncological indications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What therapeutic drugs were evaluated in the CodeBreaK 300 clinical trial?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f779edc4010b4d78000039",
+        "original_query": "Is surgical resection an appropriate treatment over immunotherapy in MSI-H locally advanced rectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Is surgical resection an appropriate treatment over immunotherapy, specifically PD-1 inhibitors, in MSI-H locally advanced rectal cancer patients?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Is operative management preferable to immune checkpoint inhibitors for MSI-H locally advanced rectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is operative management for locally advanced rectal adenocarcinoma with microsatellite instability-high status more effective than immune checkpoint blockade, particularly in node-positive cases?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the comparative outcomes of surgical resection versus immunotherapy in MSI-H locally advanced rectal cancer patients, considering neoadjuvant therapy?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66081d61fdcbea915f000007",
+        "original_query": "Is One-carbon (1C)  metabolism associated with folate?",
+        "expanded_queries": [
+            {
+                "query": "Is single-carbon metabolism linked to folic acid?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the connection between C1 metabolic pathways and folates?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "How does folate influence One-carbon (1C) metabolism and the methionine cycle?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is One-carbon (1C) metabolism associated with folate in the context of purine synthesis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660bb7f9fdcbea915f000029",
+        "original_query": "What type of drug is administered to the mother for the prevention of lung immaturity when a preterm delivery is anticipated?",
+        "expanded_queries": [
+            {
+                "query": "What specific antenatal corticosteroid agent, like betamethasone, is administered to the mother for the prophylaxis of infant respiratory distress syndrome, a complication of premature birth due to underdeveloped pulmonary parenchyma, when early delivery is anticipated, and what are the maternal or fetal indications, considering the risk of neonatal lung hypoplasia?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What specific antenatal corticosteroid medication, such as betamethasone or dexamethasone, is administered to the mother for the prophylaxis of infant respiratory distress syndrome, a complication of premature birth due to underdeveloped lung tissue, when early delivery is anticipated, and what are the maternal or fetal indications?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What specific antenatal corticosteroid medication is administered to the mother for the prophylaxis of infant respiratory distress syndrome, a complication of premature birth due to underdeveloped lung tissue, when early delivery is anticipated, and what are the maternal or fetal indications for its use in improving fetal lung maturation?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What specific antenatal corticosteroid medication is administered to the mother for the prophylaxis of infant respiratory distress syndrome, a complication of premature birth due to underdeveloped lung tissue, when early delivery is anticipated, and what are the maternal or fetal indications, including effects on surfactant production?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "65d132101930410b13000035",
+        "original_query": "Is Depatuxizumab mafodotin effective for glioblastoma?",
+        "expanded_queries": [
+            {
+                "query": "Is Depatuxizumab mafodotin efficacious for glioblastoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the efficacy of Depatuxizumab mafodotin in treating glioblastoma multiforme?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is Depatuxizumab mafodotin effective for glioblastoma, specifically for grade IV astrocytoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is Depatuxizumab mafodotin an effective therapy for glioblastoma, particularly in adult patients with newly diagnosed disease?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099af7fdcbea915f000020",
+        "original_query": "Is the use of Bevacizumab indicated after progression to a previous regimen with Bevacizumab in advanced colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Is the administration of Avastin appropriate following prior treatment with Bevacizumab in metastatic colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the indication for Bevacizumab re-treatment after disease progression on a Bevacizumab-containing regimen in patients with stage IV colon cancer?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is Bevacizumab indicated for advanced colorectal carcinoma progression after a Bevacizumab-based regimen, particularly in patients refractory to prior chemotherapy combinations?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Is the use of Bevacizumab indicated after progression to a previous regimen with Bevacizumab in advanced colorectal cancer patients, considering efficacy in liver metastases?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f48fa2c4010b4d7800000f",
+        "original_query": "Please list the psychoactive drugs used to treat mental health disorders.",
+        "expanded_queries": [
+            {
+                "query": "Enumerate the psychotropic drugs employed in the clinical treatment of mental health conditions.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Enumerate the psychotropic medications, such as mood stabilizers and anxiolytics, employed in the clinical treatment of psychiatric disorders and their associated symptomology.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "List the psychopharmacological agents, including antidepressants and antipsychotics, utilized in the therapeutic management of psychiatric illnesses.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "List the psychoactive medications utilized in the therapeutic management of psychiatric illnesses.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "660d2299fdcbea915f000038",
+        "original_query": "List of attenuated viral vaccines still in use.",
+        "expanded_queries": [
+            {
+                "query": "Current list of attenuated viral vaccines and their target pathogens.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "List of live attenuated viral vaccines, including subtypes and their current usage.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Current list of live attenuated viral immunizations.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "List of attenuated viral vaccines still in use for preventing infectious diseases.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd9071930410b13000024",
+        "original_query": "What was tested in the PATCH-Trauma trial?",
+        "expanded_queries": [
+            {
+                "query": "What novel therapeutic strategies, including innovative anti-shock interventions and their effects on hemodynamic stability, were evaluated in the PATCH-Trauma trial for severe trauma patients suffering from hemorrhagic shock?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What investigational therapeutic modalities, including novel anti-shock interventions and their place in advanced trauma care, were assessed in the PATCH-Trauma trial for managing severe trauma patients with hemorrhagic shock?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What novel therapeutic strategies, such as novel anti-shock treatments and their impact on coagulopathy, were assessed in the PATCH-Trauma trial for managing severe trauma patients with hemorrhagic shock?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What experimental medical interventions, such as advanced anti-shock agents, were investigated in the PATCH-Trauma study for the management of trauma victims with hypovolemic shock?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099c01fdcbea915f000023",
+        "original_query": "What is the most appropriate dose of capecitabine in concurrent treatment with radiotherapy for neoadjuvant therapy of locally advanced rectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "What is the ideal dosage of capecitabine with concurrent radiotherapy for neoadjuvant therapy in locally advanced rectal adenocarcinoma, examining toxicity profiles?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the ideal dosage of capecitabine in conjunction with radiation therapy for the neoadjuvant management of locally advanced rectal malignancy?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the optimal dose of capecitabine combined with radiotherapy for neoadjuvant therapy of locally advanced rectal cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the optimal dose of capecitabine in combination with chemoradiation for neoadjuvant treatment of locally advanced rectal cancer, assessing pathological complete response?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "6609827afdcbea915f000011",
+        "original_query": "Is Tako-Tsubo syndrome is an irreversible form of an acute stress-related cardiomyopathy?",
+        "expanded_queries": [
+            {
+                "query": "Is apical ballooning syndrome an irreversible outcome of acute stress-induced cardiomyopathy, specifically transient apical ballooning?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is apical ballooning syndrome an irreversible manifestation of acute stress-induced cardiomyopathy with preserved ejection fraction?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is apical ballooning syndrome an irreversible manifestation of acute stress-induced cardiomyopathy, a form of transient left ventricular dysfunction?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is apical ballooning syndrome an irreversible manifestation of acute stress-induced cardiomyopathy and its association with catecholamine surge?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660d7491fdcbea915f000041",
+        "original_query": "New treatments in multiple sclerosis.",
+        "expanded_queries": [
+            {
+                "query": "Novel disease-modifying therapies for MS and their clinical efficacy.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Novel therapies for multiple sclerosis.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Emerging treatment modalities for MS.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "New treatments for relapsing-remitting multiple sclerosis.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65cfcc8f1930410b13000018",
+        "original_query": "Is UGT1A1 implicated in Crigler–Najjar syndrome?",
+        "expanded_queries": [
+            {
+                "query": "Is UGT1A1 implicated in Crigler–Najjar syndrome?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Does UGT1A1 play a role in Crigler–Najjar syndrome pathogenesis?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Does UGT1A1 deficiency lead to Crigler–Najjar syndrome phenotypes, impacting hepatic glucuronidation capacity?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is the UGT1A1 gene product essential for glucuronidation in Crigler–Najjar syndrome, a metabolic disorder?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "65f77596c4010b4d7800002c",
+        "original_query": "Should PDYD polymorphism determination be routinely performed in patients with colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Is routine determination of PDYD gene variations advisable for individuals with colon or rectal carcinoma, specifically regarding therapeutic strategies and clinical outcomes?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should PDYD polymorphism determination be routinely performed in patients with colorectal cancer patients, specifically for predicting treatment response?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Should PDYD polymorphism testing be a standard diagnostic procedure for colorectal cancer patients, evaluating its prognostic significance?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should PDYD genotype testing be standard practice for individuals diagnosed with colorectal malignancy?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "660710b7fdcbea915f000002",
+        "original_query": "What is the function of the sodium leak channel (NALCN)?",
+        "expanded_queries": [
+            {
+                "query": "What is the role of the sodium leak channel (NALCN), a non-selective cation channel, in central respiratory control?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the function of the sodium leak channel (NALCN) in neuronal excitability?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the function of the sodium leak channel (NALCN) and its involvement in pain signaling?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the physiological contribution of the neuronal sodium leak channel NALCN?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "660d70b3fdcbea915f00003f",
+        "original_query": "Cancer risk in transgender individuals.",
+        "expanded_queries": [
+            {
+                "query": "Malignancy risk in transgender persons undergoing gender-affirming care and its epidemiological correlates.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Cancer risk in transgender individuals: impact of medical transition.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Cancer risk in transgender individuals undergoing hormone therapy.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Malignancy risk in transgender persons.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d372231930410b13000047",
+        "original_query": "Does Lenvatinib plus pembrolizumab improve prognosis of advanced hepatocellular carcinoma?",
+        "expanded_queries": [
+            {
+                "query": "Does Lenvatinib in combination with pembrolizumab improve overall survival for patients with advanced unresectable hepatocellular carcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Does Lenvatinib in combination with pembrolizumab improve overall survival in patients with unresectable hepatocellular carcinoma, specifically assessing efficacy in Child-Pugh A cirrhosis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Does Lenvatinib plus pembrolizumab improve survival in unresectable liver cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Does Lenvatinib combined with pembrolizumab enhance survival in unresectable hepatocellular carcinoma, considering progression-free survival as an endpoint?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "660998d1fdcbea915f000013",
+        "original_query": "What molecular subtypes of colon cancer are associated to smoking?",
+        "expanded_queries": [
+            {
+                "query": "What molecular subtypes of colon cancer are associated with smoking, specifically regarding microsatellite instability status?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What molecular classifications of colorectal adenocarcinoma, such as MSI-H or MSS, are linked to tobacco use and impact patient outcomes?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What molecular subtypes of colon cancer are associated with smoking, and how does this relate to tumor mutational burden?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What molecular subtypes of colon cancer, including specific gene expression profiles, are associated with smoking?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "660877c8fdcbea915f000008",
+        "original_query": "What part of the cell is mitophagy associated with?",
+        "expanded_queries": [
+            {
+                "query": "What organelle within the cell is mitophagy, a form of selective autophagy, associated with?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Which cellular organelle is linked to mitophagy, the process of selective mitochondrial degradation?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What cellular component is mitophagy linked to?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which intracellular organelle is involved in selective autophagy of mitochondria?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "660d2a50fdcbea915f00003a",
+        "original_query": "What is the association between statins and stroke?",
+        "expanded_queries": [
+            {
+                "query": "What is the association between statins and stroke?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 10.0
+            },
+            {
+                "query": "What is the association between statins (HMG-CoA reductase inhibitors) and ischemic cerebrovascular accidents?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What is the relationship between HMG-CoA reductase inhibitors, a class of lipid-lowering agents, and cerebrovascular accident?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the relationship between HMG-CoA reductase inhibitors and ischemic stroke?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd02e1930410b1300001c",
+        "original_query": "What channel is targeted by VX-548?",
+        "expanded_queries": [
+            {
+                "query": "What is the selective targeting of VX-548 on Nav1.7 and Nav1.8 sodium channels for analgesic effects?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.9
+            },
+            {
+                "query": "What Nav1.8 channel is targeted by VX-548 for pain relief?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What sodium channel subtype is modulated by VX-548?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What specific voltage-gated sodium channel subfamily is the target of VX-548?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "66099926fdcbea915f000016",
+        "original_query": "What is the most effective drug for oxaliplatin-induced neuropathy?",
+        "expanded_queries": [
+            {
+                "query": "What is the optimal pharmacological agent for oxaliplatin-associated peripheral neurotoxicity?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the optimal pharmacological treatment for oxaliplatin-induced peripheral neurotoxicity, including grading and progression?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the most effective medication for oxaliplatin-induced nerve damage?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the most effective drug for oxaliplatin-induced sensory neuropathy and its management?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f37bb1c4010b4d7800000d",
+        "original_query": "What is Microcoring used for",
+        "expanded_queries": [
+            {
+                "query": "What is Microcoring used for in prostate biopsy for Gleason scoring",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is Microcoring utilized for in prostate needle biopsy and its diagnostic accuracy",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is Microcoring used for in prostate biopsy and its role in cancer detection",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the applications of Microcoring in prostate tissue sampling",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "660bbc09fdcbea915f00002a",
+        "original_query": "What symptoms can be expected in women suffering from endometriosis?",
+        "expanded_queries": [
+            {
+                "query": "What are the clinical manifestations and common sequelae in women with endometriosis, such as dysmenorrhea and dyspareunia?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the characteristic signs and symptoms experienced by females with endometriosis?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What symptoms can be expected in women suffering from endometriosis, including gastrointestinal and urinary issues?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What clinical manifestations can be expected in women suffering from endometriosis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65cf6c301930410b13000008",
+        "original_query": "What is the mechanism of action of Mirvetuximab Soravtansine?",
+        "expanded_queries": [
+            {
+                "query": "What is the cellular and molecular mechanism of action of Mirvetuximab Soravtansine, a folate receptor alpha targeted antibody-drug conjugate, and its cytotoxic payload delivery, exploring lysosomal degradation pathways and drug release kinetics?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the cellular and molecular mechanism of action of Mirvetuximab Soravtansine, a FR-alpha directed antibody-drug conjugate, and its cytotoxic payload delivery, considering receptor internalization and intracellular trafficking?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the cellular and molecular mechanism of action of Mirvetuximab Soravtansine, a FR-alpha directed antibody-drug conjugate, and its cytotoxic payload delivery, focusing on endosomal escape?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the cellular and molecular mechanism of action of Mirvetuximab Soravtansine, a FR-alpha directed antibody-drug conjugate, and its cytotoxic payload delivery in ovarian cancer cells?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f778dbc4010b4d78000035",
+        "original_query": "Is watch-and-wait policy after neoadjuvant therapy a cost-effective policy for locally advanced rectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Analyzing the economic value of non-operative management, such as 'watch and wait' post-neoadjuvant therapy, for patients with locally advanced rectal adenocarcinoma, focusing on minimal residual disease detection, recurrence rates, patient-reported outcomes (PROs), disease-free survival, and the impact on quality of life and overall survival.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Evaluating the cost-effectiveness of 'watch and wait' management post-neoadjuvant therapy for locally advanced rectal adenocarcinoma, focusing on residual disease detection, recurrence rates, patient-reported outcomes, and disease-free survival in the context of oncologic outcomes and patient well-being.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Evaluating the cost-effectiveness of expectant management, such as 'watch and wait' post-neoadjuvant therapy, for patients with locally advanced rectal adenocarcinoma, focusing on minimal residual disease detection, recurrence rates, patient-reported outcomes (PROs), and disease-free survival.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Assessing the financial utility of conservative management, such as 'watch and wait' following neoadjuvant treatment, for individuals with locally advanced rectal adenocarcinoma, with an emphasis on minimal residual disease identification, relapse frequencies, patient-reported outcomes (PROs), and event-free survival.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "66088ddbfdcbea915f00000d",
+        "original_query": "Are senolytics used to treat cardiovascular disease?",
+        "expanded_queries": [
+            {
+                "query": "Are senolytics used to treat heart disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Are senolytic agents utilized in the management of cardiac pathologies?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Are senolytics used to treat cardiovascular disease, specifically atherosclerosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Are senolytics used to treat cardiovascular disease and its impact on vascular aging?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "660c0486fdcbea915f00002d",
+        "original_query": "What is the cause of Brazilian spotted fever?",
+        "expanded_queries": [
+            {
+                "query": "What is the cause of Brazilian spotted fever and its relation to Rickettsia infections, specifically Rickettsia rickettsii?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the etiology of Brazilian spotted fever, a severe febrile illness, and its connection to Rickettsia species?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the etiology of Brazilian spotted fever and its association with Rickettsia infections?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the cause of Brazilian spotted fever, a tick-borne illness, and its relation to Rickettsia infections?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65cfcf201930410b1300001b",
+        "original_query": "Can Nitrofurantoin cause Lung Injury?",
+        "expanded_queries": [
+            {
+                "query": "Can Nitrofurantoin cause Pulmonary Injury?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Does Nitrofurantoin induce Respiratory Tract Damage?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Can Nitrofurantoin cause Acute Lung Injury?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the risk of Nitrofurantoin-induced Pulmonary Fibrosis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "66099a25fdcbea915f00001e",
+        "original_query": "What is the first-line treatment for BRAF mutated advanced colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "What is the first-line treatment for BRAF V600E mutated unresectable metastatic colorectal cancer with optimal sequencing?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the primary management for BRAF V600E mutated stage IV colorectal adenocarcinoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the first-line treatment for BRAF mutated advanced colorectal cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the initial therapy for BRAF mutated metastatic colorectal cancer with specific targeted agents?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f1d9f8c4010b4d78000006",
+        "original_query": "List the causes of Restrictive cardiomyopathy (RCM)",
+        "expanded_queries": [
+            {
+                "query": "What are the etiologies of Restrictive Cardiomyopathy (RCM), including specific genetic disorders (e.g., amyloidosis genes) and primary RCM forms, and their association with myocardial infiltration and resulting diastolic dysfunction, particularly focusing on TTR amyloidosis, sarcoidosis, and hemochromatosis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the etiologies of Restrictive Cardiomyopathy (RCM), including specific genetic disorders (e.g., amyloidosis genes) and primary RCM forms, and their association with myocardial infiltration and resulting diastolic dysfunction, particularly focusing on TTR amyloidosis and cardiac AL amyloidosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the etiologies of Restrictive Cardiomyopathy (RCM), including specific genetic disorders (e.g., amyloidosis genes) and primary RCM forms, and their association with myocardial infiltration and resulting diastolic dysfunction, particularly focusing on TTR amyloidosis and its impact on cardiac mechanics and hemodynamics?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Investigating the causes of Restrictive Cardiomyopathy (RCM), encompassing hereditary conditions like genes in amyloidosis and primary RCM types, their link to myocardial infiltration and impaired diastole, with an emphasis on TTR amyloidosis and the role of infiltrating substances and interstitial fibrosis.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "660d17dffdcbea915f000037",
+        "original_query": "Trends of acute epiglottitis in children.",
+        "expanded_queries": [
+            {
+                "query": "Trends of acute epiglottitis in children with Haemophilus influenzae type b.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Trends of acute epiglottitis in children and its complications.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Trends of acute epiglottitis in children and associated airway management.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Prevalence of pediatric supraglottitis and its bacterial causes.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65d12c451930410b13000032",
+        "original_query": "Is Omaveloxolone effective for Friedreich Ataxia?",
+        "expanded_queries": [
+            {
+                "query": "Does Omaveloxolone show efficacy for Friedreich's hereditary ataxia patients?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is Omaveloxolone effective in managing Friedreich's hereditary ataxia?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is Omaveloxolone effective in ameliorating symptoms of Friedreich's hereditary ataxia, specifically gait ataxia?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is Omaveloxolone efficacious in treating Friedreich's hereditary ataxia, a spinocerebellar degeneration?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "6609997ffdcbea915f000019",
+        "original_query": "What non-colonic tumors are associated with Lynch syndrome?",
+        "expanded_queries": [
+            {
+                "query": "What specific types of non-colonic neoplasms, such as gastric or ovarian tumors, are associated with Lynch syndrome?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What non-colonic tumors are associated with Lynch syndrome, specifically endometrial cancer?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What extracolonic cancers, like pancreatic adenocarcinomas, are associated with Lynch syndrome and its associated genetic predispositions?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What extracolonic malignancies are linked to Lynch syndrome?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.1
+            }
+        ]
+    }
+]

@@ -1,0 +1,2212 @@
+[
+    {
+        "query_id": "65cfad2d1930410b13000014",
+        "original_query": "Concizumab is used for which diseases?",
+        "expanded_queries": [
+            {
+                "query": "For which diseases, disorders, or clinical syndromes is Concizumab indicated?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Concizumab is used for which disorders or pathological conditions?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Concizumab is used for which diseases or syndromes, including autoimmune disorders and metabolic diseases?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Concizumab is used for which diseases or syndromes, particularly those affecting the autonomic nervous system or skeletal system?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f7736fc4010b4d78000024",
+        "original_query": "What type of extracolonic tumors does the PMS2 germline mutation cause?",
+        "expanded_queries": [
+            {
+                "query": "What kind of extracolonic neoplasms are caused by PMS2 germline mutations?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What extracolonic neoplasms are associated with germ-line mutations in DNA mismatch repair protein PMS2?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What specific extracolonic tumors are causally linked to PMS2 germline mutations, such as those in the ascending colon?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "What types of extracolonic tumors, including neoplasms of the cecum and sigmoid colon, are caused by PMS2 germline mutations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.4
+            }
+        ]
+    },
+    {
+        "query_id": "65f7080fc4010b4d78000019",
+        "original_query": "Do stroke patients have a lower risk of Obstructive Sleep Apnea?",
+        "expanded_queries": [
+            {
+                "query": "Do cerebrovascular accident patients have a lower risk of Obstructive Sleep Apnea?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Do patients with cerebral vascular events have a lower incidence of OSA?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Do stroke patients have a lower risk of Obstructive Sleep Apnea, specifically in relation to cardiovascular injury?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "Do stroke patients have a lower risk of Obstructive Sleep Apnea, considering their potential for transient ischemic attacks?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f859b2c4010b4d78000050",
+        "original_query": "Should all babies diagnosed with spina bifida be operated within the first week of life?",
+        "expanded_queries": [
+            {
+                "query": "Should all infants diagnosed with spinal dysraphism be operated within the first week of life?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Should all neonates diagnosed with meningomyelocele undergo surgery within the first week of postnatal life?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Should all infants diagnosed with congenital anomaly of spinal cord, specifically spina bifida, be operated within the first week of life?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the optimal surgical timing for infants diagnosed with myelomeningocele and hydrocephalus in the first week of life?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "6446884b57b1c7a31500006f",
+        "original_query": "What is Oculopharyngeal Muscular Dystrophy (OPMD)?",
+        "expanded_queries": [
+            {
+                "query": "What is Oculopharyngeal Muscular Dystrophy (OPMD), or Graefe's disease, and its impact on ocular motility and pharyngeal muscle function, particularly concerning progressive external ophthalmoplegia and dysphagia linked to autosomal dominant inheritance, and its characteristic symptoms such as ptosis and limb weakness?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Investigate Oculopharyngeal Muscular Dystrophy (OPMD), also known as Graefe's disease, focusing on its impact on eye movement disorders and pharyngeal muscle weakness, specifically progressive external ophthalmoplegia and dysphagia with autosomal dominant inheritance patterns, and its association with ptosis and impact on swallowing reflex initiation.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is Oculopharyngeal Muscular Dystrophy (OPMD), or Graefe's disease, and its impact on ocular motility and pharyngeal muscle function, particularly concerning progressive external ophthalmoplegia and dysphagia linked to autosomal dominant inheritance, and its relationship to myopathy of extraocular muscles?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Explore Oculopharyngeal Muscular Dystrophy (OPMD), also known as Graefe's disease, detailing its influence on ocular motility and pharyngeal muscle function, with a focus on chronic progressive external ophthalmoplegia and deglutition disorders in the context of autosomal dominant inheritance.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65d144731930410b13000040",
+        "original_query": "What is the mechanisms of action of Dersimelagon?",
+        "expanded_queries": [
+            {
+                "query": "What are the molecular mechanisms and pharmacological actions of Dersimelagon, and what are its resulting clinical effects and potential side effects?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the pharmacologic mechanism attribute of Dersimelagon and its clinical action, specifically its interaction with receptors?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Describe the molecular mechanisms of action for Dersimelagon and its physiological effects.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is the pharmacologic mechanism attribute of Dersimelagon, including its cellular action, and its overall clinical effect?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f7728fc4010b4d78000021",
+        "original_query": "What proportion of risk is attributable to obesity in colorectal cancer women development?",
+        "expanded_queries": [
+            {
+                "query": "What proportion of risk is attributable to obesity in malignant colorectal neoplasm development in women?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What percentage of risk is attributable to abdominal obesity in malignant colorectal neoplasm development in women?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the attributable risk percentage of generalized obesity in the development of colorectal cancer among women, considering a moderate risk of progression?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the proportion of risk associated with having too much body fat in the development of colorectal neoplasms in females?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f490fac4010b4d78000010",
+        "original_query": "Has MDMA(ecstasy) been successfully used to treat PTSD disorder?",
+        "expanded_queries": [
+            {
+                "query": "Has MDMA (ecstasy) been successfully used to treat PTSD disorder, specifically as a treatment for mental health disorders?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Has MDMA (ecstasy) been successfully used to treat PTSD disorder, a type of mental illness?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Has MDMA(ecstasy) been demonstrated to be effective for treating Post-Traumatic Stress Disorder?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can MDMA (ecstasy) effectively treat Post-Traumatic Stress Disorder, and what are its effects on related psychiatric illnesses?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f843cbc4010b4d78000042",
+        "original_query": "What is a spillover event?",
+        "expanded_queries": [
+            {
+                "query": "Detail a spillover event, its genesis (e.g., focal origin), associated pathogeneses, and potential public health consequences (e.g., communicable disease management), considering zoonotic and environmental origins.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Explain a spillover event, including its origins, causative agents, and potential public health consequences, with an emphasis on epidemiologic factors and disease transmission.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Explain a spillover event, including its origins, causative agents, and potential public health consequences, focusing on zoonotic origins.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Explain a spillover event, including its origins, causative agents, and potential public health consequences, considering environmental factors.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "64467f8657b1c7a31500006d",
+        "original_query": "How can Emery-Dreifuss Muscular Dystrophy (EDMD) be inherited?",
+        "expanded_queries": [
+            {
+                "query": "How is EMD inherited, specifically the autosomal dominant Emery-Dreifuss muscular dystrophy, and what are its paternal inheritance implications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the inheritance patterns of Muscular Dystrophy, Emery-Dreifuss (EMD)?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "How can Emery-Dreifuss Muscular Dystrophy (EDMD) be inherited, specifically focusing on X-linked Emery-Dreifuss muscular dystrophy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "How is Emery-Dreifuss Muscular Dystrophy (EDMD) inherited, considering its autosomal recessive forms?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d12b451930410b13000031",
+        "original_query": "Can valproate be used during pregnancy?",
+        "expanded_queries": [
+            {
+                "query": "What is the safety profile of sodium valproate during pregnancy for individuals with a low risk pregnancy and normal estimated date of delivery?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Can valproate sodium be safely administered during pregnancy with a history of premature rupture of membranes?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is divalproex sodium safe for use during pregnancy, particularly in cases of multiple conception?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Can valproate be used during first trimester pregnancy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f7725ec4010b4d78000020",
+        "original_query": "Which dietary compounds are associated with colorectal cancer incidence?",
+        "expanded_queries": [
+            {
+                "query": "What dietary compounds are linked to malignant colorectal neoplasm incidence, specifically focusing on primary malignant neoplasms of the large intestine?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What dietary compounds are linked to malignant colorectal neoplasm incidence and its specific subtypes like adenocarcinoma of the large intestine?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What dietary substances are associated with colorectal cancer morbidity?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What dietary compounds are linked to malignant colorectal neoplasm incidence and potential causative agents?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f494d7c4010b4d78000013",
+        "original_query": "What is the relationship between  Electroporation (EP) and DNA vaccines?",
+        "expanded_queries": [
+            {
+                "query": "What is the association between Electroporation (EP) and DNA vaccines?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the relationship between Electroporation (EP) and DNA vaccines in terms of immune response enhancement?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Exploring the direct and indirect relationships between Electroporation (EP) and the efficacy of DNA vaccines.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "How do Electroporation (EP) and DNA vaccine products relate to each other?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "65f84d20c4010b4d7800004a",
+        "original_query": "Is measles immunisation the best public health approach to reduce incidence of measles worldwide?",
+        "expanded_queries": [
+            {
+                "query": "Is Measles morbillivirus vaccination the most effective public health intervention to reduce Measles incidence worldwide, evaluating vaccine efficacy and population health metrics?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is measles virus vaccination the optimal public health strategy to decrease morbilli incidence globally, considering vaccination coverage, community health status, and the role of measles virus antibodies in immunity?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is measles virus vaccination the optimal public health strategy to decrease rubeola incidence globally, considering vaccination coverage and community health status?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is rubeola vaccination the optimal public health strategy to decrease morbilli incidence globally, considering vaccination coverage, community health status, and the incidence of post-measles encephalitis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "64179034690f196b5100002b",
+        "original_query": "What type of DMD can golodirsen be used for?",
+        "expanded_queries": [
+            {
+                "query": "What specific Duchenne muscular dystrophy (Muscular Dystrophy, Duchenne) phenotypes are treatable with golodirsen, an antisense oligonucleotide-containing product?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What type of Duchenne muscular dystrophy, specifically related to dystrophin deficiency, can golodirsen be used for?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What type of Muscular Dystrophy, Duchenne can golodirsen be used for?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What subtypes of X-linked muscular dystrophy with abnormal dystrophin, like Duchenne muscular dystrophy, can golodirsen treat?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65d137871930410b1300003e",
+        "original_query": "What are active ingredients of Trikafta?",
+        "expanded_queries": [
+            {
+                "query": "What are the ingredients, including precise active ingredients, of Trikafta?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the precise active ingredients in Trikafta?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the principal active constituents and excipients in Trikafta?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the primary active constituents and excipients, such as viscosity modifiers, of Trikafta?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f77397c4010b4d78000025",
+        "original_query": "What proportion of alteration in NTRK genes are attributable to colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "What fraction of gene mutations in NTRK loci contribute to colorectal cancer, factoring in microsatellite instability?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What percentage of gene mutations in NTRK genes are associated with colorectal adenocarcinoma, considering microsatellite instability and the role of gene amplification?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What percentage of genomic alterations in NTRK genes are associated with colorectal adenocarcinoma, considering microsatellite instability?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What proportion of genomic alterations in NTRK genes are attributable to malignant colorectal neoplasm, considering microsatellite instability and gene amplification?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f1d234c4010b4d78000005",
+        "original_query": "Please list the Janus Kinase inhibitors used to treat Inflammatory Bowel Disease(IBD)",
+        "expanded_queries": [
+            {
+                "query": "What specific Janus Kinase inhibitors, such as Tofacitinib or Upadacitinib, are used for the management of Inflammatory Bowel Disease?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Which Janus Kinase inhibitors, like Baricitinib or Filgotinib, are employed for the treatment intent of managing Inflammatory Bowel Disease, particularly Crohn's disease?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What specific Janus Kinase inhibitors are effective in the management of Crohn's disease, a type of Inflammatory Bowel Disease?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which Janus Kinase inhibitors are employed for the treatment of Inflammatory Bowel Disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f83281c4010b4d78000040",
+        "original_query": "Are only babies and young children at risk of severe malaria in endemic areas?",
+        "expanded_queries": [
+            {
+                "query": "Are only babies and young children at risk of severe malaria, specifically Plasmodium falciparum, in endemic areas?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Are only infants and young children at risk of severe malaria in endemic areas?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Do only infants and young children face a risk of severe paludism in endemic regions?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "Are only infants, including toddlers and preschool children, at risk of severe malaria in endemic areas?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "64414bdb57b1c7a315000058",
+        "original_query": "What types of glucosteroids are used for the management of Duchenne muscular dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What types of corticosteroids are employed in the disease management for DMD (Duchenne muscular dystrophy)?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What types of glucosteroids are employed in the management procedure for DMD (Duchenne muscular dystrophy) and what are their effects on muscle function?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What types of glucosteroids are employed in the management procedure for DMD (Duchenne muscular dystrophy), considering potential side effects of long-term use?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Which corticosteroids are used in the disease management of Duchenne muscular dystrophy, specifically regarding administration protocols for progressive muscular dystrophy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd4b21930410b13000020",
+        "original_query": "Cilta-cel was developed for treatment of which disease?",
+        "expanded_queries": [
+            {
+                "query": "What disease is Cilta-cel indicated as a therapeutic intervention for?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Cilta-cel was developed for the therapy of which disorder?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Cilta-cel was developed for treatment of which disease, specifically involving gene therapy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.2
+            },
+            {
+                "query": "For which disorder involving the oral cavity was Cilta-cel developed as a treatment?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 7.6
+            }
+        ]
+    },
+    {
+        "query_id": "65f772d3c4010b4d78000022",
+        "original_query": "Which oncogene somatic mutations are associated to in situ carcinoma evolution from colonic polyp adenomas?",
+        "expanded_queries": [
+            {
+                "query": "What oncogene somatic mutations drive the clonal evolution of in situ carcinoma from adenomatous polyps of the colon, specifically considering adenoma to carcinoma sequences?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What oncogene genetic mutations are linked to carcinoma in situ progression from colonic adenomas?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which oncogene somatic mutations are associated with in situ carcinoma evolution from colonic polyp adenomas, particularly concerning gene amplification events?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Explore the association between oncogene somatic mutations and the evolutionary trajectory from colonic adenomatous polyps to carcinoma in situ, focusing on molecular evolution.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f1eb84c4010b4d78000008",
+        "original_query": "What is prurigo nodularis?",
+        "expanded_queries": [
+            {
+                "query": "What is nodular prurigo, a noninfectious, erythematous, papular skin disease associated with cutaneous hypersensitivity, and what are its specific skin nodule manifestations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is nodular prurigo, a noninfectious, erythematous, papular skin disease associated with cutaneous hypersensitivity and characterized by pruritus?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is nodular prurigo, a noninfectious, erythematous, papular skin disease associated with cutaneous hypersensitivity, and its association with atopic dermatitis?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is nodular prurigo, a noninfectious, erythematous, papular skin disease associated with cutaneous hypersensitivity and potentially triggered by insect bites?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f8447fc4010b4d78000043",
+        "original_query": "What is the main cause of spillover events?",
+        "expanded_queries": [
+            {
+                "query": "What is the main cause of spillover events of novel infectious agents?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the main cause of spillover events, considering the human-animal interface?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What are the principal etiologies for pathogen spillover events?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is the primary driver of zoonotic transmission?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.0
+            }
+        ]
+    },
+    {
+        "query_id": "644108b157b1c7a315000053",
+        "original_query": "What are the most commonly used pain scales for the measurement of pain in ICU?",
+        "expanded_queries": [
+            {
+                "query": "What are the most common pain assessment techniques for evaluating nociception in intensive care environments, such as the Visual Analog Scale and its use with sedated patients?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the most prevalent pain assessment instruments for the evaluation of nociception in intensive care environments, considering patient sedation levels?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the most prevalent pain assessment instruments for the evaluation of nociception in intensive care environments, focusing on objective physiological measures?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the most prevalent pain assessment instruments for the evaluation of nociception in intensive care environments, including scales for adult and pediatric populations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65d373e21930410b13000049",
+        "original_query": "What medication were tested in the PEMMELA trial?",
+        "expanded_queries": [
+            {
+                "query": "Which pharmaceutical preparations were evaluated in the PEMMELA trial?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What pharmaceutical or biologic products were assessed during the PEMMELA clinical drug trial?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Which specific drug or medicament substances were investigated in the PEMMELA trial, focusing on their administration routes?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "Which medicinal products, including prodrugs, were investigated in the PEMMELA trial, with a focus on drug administration methods?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f77328c4010b4d78000023",
+        "original_query": "What is the pathophysiological mechanism by which the microbiota produce malignant lesions in colonic mucosa?",
+        "expanded_queries": [
+            {
+                "query": "What is the pathophysiological mechanism by which microbiota promote malignant lesions in colonic mucosa, particularly affecting the colonic epithelium?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Investigate the pathophysiological mechanisms of microbiota-induced malignant lesions in colonic mucosa, considering the role of immunopathology.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the physiological mechanism by which the gastrointestinal microbiome causes malignant lesions in the colonic mucous membrane?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Explore the pathological mechanisms of microbiota-driven malignant lesions in colonic mucosa, focusing on the colonic crypt of Lieberkühn.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65ef83acdffffb9b6b000002",
+        "original_query": "is carotenodermia caused by an excess of lycopene in the diet?",
+        "expanded_queries": [
+            {
+                "query": "is hyperlycopenemia from dietary intake associated with carotenodermia, a disorder of skin coloration from carotenoid overload?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "can hyperlycopenemia from excessive dietary intake manifest as carotenodermia, a disorder of skin pigmentation due to carotenoid overload, and what are the characteristic clinical findings of this condition?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "can excessive dietary lycopene lead to carotenodermia, a skin pigmentation disorder characterized by carotenoid overload, and does this condition affect specific body areas like the palms and soles?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "can excessive dietary lycopene intake cause carotenodermia, a condition characterized by altered skin pigmentation due to carotenoid excess?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f85231c4010b4d7800004d",
+        "original_query": "Which are the two main active ingredients of the standard PrEP (Pre-Exposure Prophylaxis)?",
+        "expanded_queries": [
+            {
+                "query": "What are the two key active pharmaceutical agents in standard Pre-Exposure Prophylaxis, a prophylactic treatment used to prevent HIV transmission and other related health conditions?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the two main active ingredients of standard PrEP (Pre-Exposure Prophylaxis), which is a form of prophylactic treatment for HIV prevention?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the two primary active pharmaceutical agents in standard Pre-Exposure Prophylaxis, a method of preventative treatment?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Identify the two principal active drug components of standard Pre-Exposure Prophylaxis, which serves as a form of preventive therapy.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "6451007857b1c7a315000093",
+        "original_query": "What is the cause of Leigh syndrome?",
+        "expanded_queries": [
+            {
+                "query": "What is the etiology of Leigh disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the causes of Subacute necrotizing encephalomyelopathy (SNEM)?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the cause of Leigh syndrome, particularly Maternally inherited Leigh syndrome?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the causes of Leigh syndrome, and is it related to metabolic disorders?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d129621930410b1300002e",
+        "original_query": "What is Primary Diffuse Meningeal Melanomatosis?",
+        "expanded_queries": [
+            {
+                "query": "What is Primary Diffuse Meningeal Melanomatosis, including its etiopathogenesis and patient presentation?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is Primary Diffuse Meningeal Melanomatosis, including its pathogenesis, clinical presentation, and associated hereditary factors?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is Primary Diffuse Meningeal Melanomatosis, including its pathogenesis, clinical presentation, and potential links to pigment deposition?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is Primary Diffuse Meningeal Melanomatosis, including its pathogenesis, clinical presentation, and relation to acquired hypermelanotic disorders?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f77236c4010b4d7800001f",
+        "original_query": "Do black race patients have worse survival in colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Do African race patients have worse survival in colorectal cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Do African race individuals have a poorer survival rate in malignant colorectal neoplasm?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Do Black patients have altered survival in colorectal cancer, considering variations in treatment response?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "Do patients from a racial group experience worse survival in malignant neoplasms of the colon and rectum?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f1dadac4010b4d78000007",
+        "original_query": "Can Antioxidant curcumin kill tumor cells?",
+        "expanded_queries": [
+            {
+                "query": "Can Antioxidant curcumin induce apoptosis in malignant neoplastic cells, including blastomas, embryonal neoplasms, and malignant gliomas?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can Antioxidant curcumin induce apoptosis in malignant neoplastic cells, including blastomas and neuroepithelial tumors of uncertain origin?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Can Antioxidant curcumin induce apoptosis in malignant neoplastic cells, including blastomas and myeloid neoplasms?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Can Antioxidant curcumin induce apoptosis in malignant neoplastic cells, including blastomas, and impact stem cell behavior in neoplasms?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f85f77c4010b4d78000053",
+        "original_query": "Should we treat all patients with glaucoma?",
+        "expanded_queries": [
+            {
+                "query": "Should we provide patient care for all individuals with glaucoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is treatment indicated for all persons diagnosed with open angle glaucoma or other forms of the disorder?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Should we treat all patients with bilateral open-angle glaucoma or glaucoma of both eyes?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Should we treat all patients with open-angle glaucoma?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65cfab681930410b13000012",
+        "original_query": "What is the mechanism of action of Pegozafermin?",
+        "expanded_queries": [
+            {
+                "query": "What is the mechanism of action of Pegozafermin?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 10.0
+            },
+            {
+                "query": "What are the mechanisms and attributes of Pegozafermin's mode of action?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the mechanisms of Pegozafermin's action, including its electrical mechanism and pharmacokinetic profile?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is the mode of action of Pegozafermin in relation to pharmacological and toxicological phenomena?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f70b9cc4010b4d7800001c",
+        "original_query": "What is the indication for Alirocumab?",
+        "expanded_queries": [
+            {
+                "query": "What are the primary indications and justifications for administering Alirocumab, a PCSK9 inhibitor, for patient care?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the indications for Alirocumab, a PCSK9 inhibitor, and its specific uses?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the indication for Alirocumab as a PCSK9 inhibitor?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the reasons for using Alirocumab?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f86a90c4010b4d78000057",
+        "original_query": "Is there an approved vaccine against Helicobacter pylori?",
+        "expanded_queries": [
+            {
+                "query": "Is there an approved vaccine product for H. pylori infection?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is there an approved vaccine for H. pylori infection to prevent Helicobacter-associated gastritis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "Are there approved vaccine products for H. pylori infection causing chronic gastritis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Are there approved vaccines against Hp - Helicobacter pylori infection?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65cec1fb1930410b13000005",
+        "original_query": "What disease can be treated with Tebentafusp?",
+        "expanded_queries": [
+            {
+                "query": "What disorder can be treated with Tebentafusp?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which clinical diseases or syndromes are treated by Tebentafusp?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What disease can be treated with Tebentafusp, specifically Otorhinolaryngologic Neoplasms?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 7.5
+            },
+            {
+                "query": "What Otorhinolaryngologic Diseases or Disorders of the nose and nasopharynx can be treated by Tebentafusp?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 6.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f856a1c4010b4d7800004e",
+        "original_query": "When was Havana Syndrome first recognized?",
+        "expanded_queries": [
+            {
+                "query": "What were the early reports of Havana Syndrome and its associated neurological symptoms?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "When was Havana Syndrome first recognized as an illness?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "When were the initial cases of Havana Syndrome reported, and what were the reported symptoms?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "When was Havana Syndrome, a type of illness, first recognized?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f86f03c4010b4d7800005b",
+        "original_query": "Is Marburg virus a member of the family of the Ebola virus (Filoviridae)?",
+        "expanded_queries": [
+            {
+                "query": "Is Marburg virus, a member of the genus Marburgvirus, part of the family Filoviridae, which also includes the genus Ebolavirus?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Is Marburg marburgvirus, a cause of Marburg virus disease, taxonomically classified under the family Filoviridae, similar to Ebola virus and its related diseases like Ebola hemorrhagic fever?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is Marburg virus a member of the family Filoviridae, alongside the genus Ebolavirus?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the taxonomic classification of Marburg virus within the Filoviridae family, and how does it compare to Ebola virus, especially in the context of hemorrhagic fever diseases?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d140e71930410b1300003f",
+        "original_query": "What medications were tested in the COSMIC-313 trial?",
+        "expanded_queries": [
+            {
+                "query": "Which medicinal products were evaluated in the COSMIC-313 trial?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What pharmaceutical or biologic products were assessed in the COSMIC-313 clinical drug trial?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Which medicinal products and their associated pharmacological assessments were evaluated in the COSMIC-313 trial?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Which drugs or medicaments, including pharmaceutical preparations, were investigated in the COSMIC-313 trial, specifically regarding their administration routes?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "65f492bbc4010b4d78000011",
+        "original_query": "Explain the action of Domperidone.",
+        "expanded_queries": [
+            {
+                "query": "Elucidate the therapeutic actions of Domperidone, focusing on its effects as a dopamine antagonist.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Describe the functional modifications induced by Domperidone, considering its mechanism of action.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Explain the action of Domperidone in the context of gastrointestinal motility.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Describe the clinical actions of Domperidone.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f86ba3c4010b4d78000059",
+        "original_query": "Which age group should never be tested for HIV infection?",
+        "expanded_queries": [
+            {
+                "query": "Which patient population should be excluded from Human Immunodeficiency Virus screening procedures?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Which population group should not undergo testing for Human Immunodeficiency Virus infection?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which demographic should not undergo screening for Human Immunodeficiency Virus infection, particularly in the context of neonatal screening?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.4
+            },
+            {
+                "query": "Which demographic should not undergo screening for Human Immunodeficiency Virus infection, considering the use of confirmatory techniques?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d12ae11930410b13000030",
+        "original_query": "Can fingolimod be used during pregnancy?",
+        "expanded_queries": [
+            {
+                "query": "Is fingolimod hydrochloride substance safe for use in pregnant women?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Can fingolimod hydrochloride be used during gestation?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can fingolimod be used during first trimester pregnancy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "Can fingolimod hydrochloride be used during a low risk pregnancy?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f38059c4010b4d7800000e",
+        "original_query": "What does capnography measure?",
+        "expanded_queries": [
+            {
+                "query": "What key physiological measurements, including expired carbon dioxide concentration and the inspiratory/expiratory ratio, does a capnograph sensor device, utilized in respiratory gas monitoring, provide?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What physiological measurements, such as end-tidal CO2 and inspired/expired ratio, does a capnograph sensor device, a type of respiratory gas monitoring equipment, provide?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What physiological measurements, including end-tidal CO2 and respiratory rate, does a capnograph, as a carbon dioxide monitor, provide?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What respired carbon dioxide concentration and other physiological measurements does a capnograph sensor device provide?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f8611dc4010b4d78000055",
+        "original_query": "Should men be immunized against Human Papilloma Virus?",
+        "expanded_queries": [
+            {
+                "query": "Should males be vaccinated against HPV?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the efficacy of HPV vaccination in men for preventing sexually transmissible infections caused by Human Papillomavirus?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should men be immunized against Human Papilloma Virus to prevent anogenital human papillomavirus infection?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is immunization recommended for men against Human papillomavirus and its associated warts virus?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd68a1930410b13000021",
+        "original_query": "Is sectoral Heterochromia associated with Crohn's disease?",
+        "expanded_queries": [
+            {
+                "query": "Is segmental heterochromia iridis linked to Morbus Crohn?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the association between sectoral heterochromia and inflammatory bowel diseases like Crohn's disease?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Is unilateral iris heterochromia associated with Crohn disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "Is sectoral heterochromia, a type of iris pigmentation distribution, associated with Crohn's disease of the ileum?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f377d5c4010b4d78000009",
+        "original_query": "List the most effective treatment methods for Madelung disease.",
+        "expanded_queries": [
+            {
+                "query": "What are the most effective surgical and conservative therapeutic procedures for Multiple symmetrical lipomatosis (Madelung disease)?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Identify the most efficacious therapies for Multiple symmetrical lipomatosis.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the most effective therapeutic procedures for Madelung disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Compare the effectiveness of various therapeutic procedures, including conservative therapy, for Madelung disease.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f847c5c4010b4d78000046",
+        "original_query": "What are common side effects of the progesterone-only pill (POP)?",
+        "expanded_queries": [
+            {
+                "query": "What are common adverse drug effects of the progesterone-only pill (POP)?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are common drug-induced reactions associated with the progesterone-only pill (POP)?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are common adverse drug reactions to the progesterone-only pill (POP), specifically concerning adverse reaction to hormone?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are common adverse drug reactions to the progesterone-only pill (POP) in the context of medication side effects?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d128f81930410b1300002d",
+        "original_query": "What is the mechanism of action of Peresolimab?",
+        "expanded_queries": [
+            {
+                "query": "What are the molecular mechanisms of Peresolimab's pharmacologic actions?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the molecular mechanisms of Peresolimab's pharmacology and its physiological effects?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the molecular mechanisms of Peresolimab's pharmacological action, specifically as an Immune checkpoint inhibitor?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the molecular mechanisms of Peresolimab's pharmacological action in relation to its pharmacokinetic profile?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.4
+            }
+        ]
+    },
+    {
+        "query_id": "65f1d021c4010b4d78000004",
+        "original_query": "Explain the difference between eosinophilic esophagitis and reflux-induced esophagitis.",
+        "expanded_queries": [
+            {
+                "query": "Compare eosinophilic esophagitis, a type of chronic esophagitis, with reflux-induced esophagitis, particularly when eosinophilic esophagitis is food-induced.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Explain the difference between eosinophilic esophagitis and reflux-induced esophagitis, focusing on eosinophilic esophagitis caused by food, and proton pump inhibitor responsive eosinophilic esophagitis.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Explain the difference between eosinophilic esophagitis and reflux-induced esophagitis, focusing on eosinophilic esophagitis caused by food and its relationship to allergic disorders of the digestive system.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Explain the distinction between eosinophilic esophagitis triggered by food and reflux-induced esophagitis, considering the role of eosinophilic infiltration of the esophagus in allergic conditions.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f84aa5c4010b4d78000047",
+        "original_query": "What are the most common symptoms of fibroids?",
+        "expanded_queries": [
+            {
+                "query": "What are the most common symptoms of leiomyomas of the uterus, particularly painful urination?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the common symptoms of fibroids, such as pelvic pain and dyspareunia?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the most common symptoms of benign uterine leiomyomas, including pain?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the typical clinical manifestations of uterine leiomyomas?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cfa22b1930410b1300000c",
+        "original_query": "What is the target of Selpercatinib?",
+        "expanded_queries": [
+            {
+                "query": "What is the target of the substance Selpercatinib (substance), considering its role as a Protein-tyrosine kinase inhibitor?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the target of the Selpercatinib medicinal product (substance), specifically regarding its interaction with target cells and its classification as a Protein-tyrosine kinase inhibitor?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the target cell of the substance Selpercatinib (substance)?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the target of the substance Selpercatinib (substance)?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "65f5a319c4010b4d78000016",
+        "original_query": "What is IL-35?",
+        "expanded_queries": [
+            {
+                "query": "What is IL-35 (Interleukin-35) and its regulatory effects on immune responses, including innate immunity recognition and potential immunosuppression?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is Interleukin-35 (IL-35) and its regulatory effects on immune responses, particularly concerning immunosuppression?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is Interleukin-35 (IL-35) and its regulatory effects on immune responses in the context of tumor escape?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is IL-35 and its modulatory effects on immunity?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f84535c4010b4d78000044",
+        "original_query": "What are the transmission mechanisms of the human Ebola infection?",
+        "expanded_queries": [
+            {
+                "query": "What are the transmission mechanisms of human Ebola hemorrhagic fever, focusing on person to person transmission and potential reinfection?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the transmission mechanisms of the human Ebola hemorrhagic fever?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the transmission mechanisms of human Ebola infection, including sexual transmission?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the transmission mechanisms of human Ebola virus disease, exploring vertical transmission?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65ce88be1930410b13000002",
+        "original_query": "What is the mechanisms of action of Sotorasib?",
+        "expanded_queries": [
+            {
+                "query": "What are the precise biochemical mechanisms and clinical actions of Sotorasib for KRAS G12C inhibition?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the molecular mechanisms of action of Sotorasib?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the mechanisms of action of Sotorasib in KRAS-mutated cancers?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Elucidate the biochemical action mechanisms of Sotorasib.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65f039fdc4010b4d78000002",
+        "original_query": "What is the vector for coxiella burnetii transmission?",
+        "expanded_queries": [
+            {
+                "query": "What are the modes of transmission for infection due to Coxiella burnetii, also known as Abattoir fever?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the insect vectors responsible for transmitting Coxiella burnetii, and what are the common transmission routes for this pathogen?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the vector for coxiella burnetii transmission and its associated disease transmission pathways?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "What are the insect vectors and parenteral transmission routes for Coxiella burnetii, including its different phases?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f82fe1c4010b4d7800003f",
+        "original_query": "Methotrexate is an antifolate medication.",
+        "expanded_queries": [
+            {
+                "query": "Amethopterin (MTX) is an antifolate medication in oral dose form, acting as a dihydrofolate reductase inhibitor.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Methotrexate is an antifolate medication, a type of dihydrofolate reductase inhibitor.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Methotrexate is an antifolate medication, impacting folate metabolism.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Amethopterin is an antifolate medication.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d131451930410b13000034",
+        "original_query": "Is GC1118 effective for glioblastoma?",
+        "expanded_queries": [
+            {
+                "query": "What is the efficacy of GC1118 in treating Glioblastoma multiforme, a high-grade glioma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the effectiveness of GC1118 in treating Glioblastoma multiforme, a malignant glioma of the brain?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is GC1118 effective for GBM - glioblastoma multiforme, a malignant glioma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is GC1118 effective for Glioblastoma multiforme (GBM), a malignant glioma, in patients with IDH wildtype mutations?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "65f70d71c4010b4d7800001e",
+        "original_query": "Is COACH syndrome a rare autosomal recessive genetic disease characterized by liver fibrosis and related to portal hypertension.",
+        "expanded_queries": [
+            {
+                "query": "What are the characteristics of COACH syndrome, an autosomal recessive genetic disease involving liver fibrosis and portal hypertension, and its association with exudative retinopathy, including specific gene mutations and genotype-phenotype correlations?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the characteristics of COACH syndrome, an autosomal recessive genetic disease involving liver fibrosis and portal hypertension, and its association with exudative retinopathy, including specific gene mutations and potential comorbidities like congenital hepatic fibrosis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the characteristics of COACH syndrome, an autosomal recessive disorder with liver fibrosis and portal hypertension, its association with exudative retinopathy and specific gene mutations, and how does it relate to other Joubert syndrome spectrum disorders?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the defining features of COACH syndrome, an autosomal recessive genetic disorder characterized by hepatic fibrosis and portal hypertension, its association with exudative retinopathy and specific gene mutations, and what are the treatment implications for related conditions like congenital hepatic fibrosis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "65f86f62c4010b4d7800005c",
+        "original_query": "Which symptoms could indicate depression in young children?",
+        "expanded_queries": [
+            {
+                "query": "What clinical manifestations suggest depressive illness in young children?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which psychological symptoms could indicate major depression, single episode in young children?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What behavioral changes indicate depression in young children, and what is the level of fatigue associated with it?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the signs of mood disorder of depressed type in childhood age persons?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d136bc1930410b1300003c",
+        "original_query": "What are active ingredients of Paxlovid?",
+        "expanded_queries": [
+            {
+                "query": "What are the primary pharmacologically active components of Paxlovid?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the principal pharmacologically active constituents of Paxlovid, including its precise active ingredients?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the primary pharmacologically active components of Paxlovid, including its main active ingredients and any drug diluents?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the principal pharmacologically active constituents of Paxlovid, and are there any drug additives?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "65f37997c4010b4d7800000b",
+        "original_query": "What is an Albatross plot used for?",
+        "expanded_queries": [
+            {
+                "query": "What is an Albatross plot, a specific visualization, used for in data analysis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the applications of Albatross plots in data interpretation?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is an Albatross plot used for in statistical analysis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is an Albatross plot, a type of graphical representation, used for?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f85df3c4010b4d78000051",
+        "original_query": "What should you do if you find an individual that you suspect has overdosed?",
+        "expanded_queries": [
+            {
+                "query": "What are the urgent clinical actions for a patient suspected of an opioid overdose, including the administration of naloxone-containing products?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the urgent management steps for a patient exhibiting signs of intentional or accidental drug overdose?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the immediate clinical actions for an individual suspected of a drug overdose?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the immediate actions for a person suspected of a drug overdose, focusing on medication administration and its potential complications?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.3
+            }
+        ]
+    },
+    {
+        "query_id": "65cebf371930410b13000004",
+        "original_query": "What is the mechanism of action of sparsentan?",
+        "expanded_queries": [
+            {
+                "query": "What are the mechanisms of action of sparsentan, considering its role as a dual endothelin angiotensin receptor antagonist?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are the modes of action of sparsentan?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the pharmacodynamic actions of sparsentan?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What are the mechanisms of action of sparsentan, specifically its signal transduction pathways and clinical effects in focal segmental glomerulosclerosis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f70915c4010b4d7800001a",
+        "original_query": "Please summarize MuSK Antibody positive Myasthenia Gravis.",
+        "expanded_queries": [
+            {
+                "query": "Provide a summary of MuSK antibody-positive Myasthenia Gravis, detailing autoantibody titers, clinical presentation of generalized myasthenia, and diagnostic autoantibody serology.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Please summarize MuSK Antibody positive Myasthenia Gravis, including information on autoantibody titers and potential treatment with pyridostigmine bromide.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Summarize MuSK antibody positive Myasthenia Gravis, including autoantibody titers and its classification as a neuromuscular transmission disorder.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Please summarize MuSK Antibody positive Myasthenia Gravis, including details on autoantibody levels.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f8418fc4010b4d78000041",
+        "original_query": "Is it advisable to bring the fever down when it is supposedly meant to assist in the fight of disease?",
+        "expanded_queries": [
+            {
+                "query": "Is it advisable to bring the fever down when it is supposedly meant to assist in the fight of disease, considering the role of fever in immune response?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is it advisable to reduce elevated body temperature when it is supposedly meant to assist in the fight of disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Should hyperthermia be managed when it is understood to aid in combating illness?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "Is it advisable to bring the fever down when it is supposedly meant to assist in the fight of disease, especially in cases of postprocedural fever?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd13f1930410b1300001d",
+        "original_query": "Can syphilis cause proctitis?",
+        "expanded_queries": [
+            {
+                "query": "Can syphilis, also known as Lues, caused by Treponema pallidum, lead to proctitis?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Does acquired syphilis or infection by Treponema pallidum cause proctitis or secondary syphilis of the anus?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is proctitis a manifestation of Luetic disease or infection by Spirochaeta pallida?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does Lues or infection by Treponema pallidum cause proctitis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f493cac4010b4d78000012",
+        "original_query": "What disorder is considered off label use for domperidone?",
+        "expanded_queries": [
+            {
+                "query": "What disorder is considered off label use for domperidone?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 10.0
+            },
+            {
+                "query": "What clinical disease or syndrome is considered off-label use for domperidone?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What psychiatric disorder is considered off label use for domperidone?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.6
+            },
+            {
+                "query": "What mental disorder is considered off label use for domperidone, particularly in conditions like tic disorder?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "65f8721ec4010b4d7800005d",
+        "original_query": "Which neurotransmitters are thought to play a role in obsessive compulsive disorder?",
+        "expanded_queries": [
+            {
+                "query": "What neurotransmitters are implicated in Obsessive-compulsive disorder?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What neurotransmitters and serotonin receptors are implicated in OCD?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What neurotransmitters and GABA agents are implicated in OCD?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What neurochemical agents are implicated in Obsessive-compulsive disorder?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d126d21930410b1300002c",
+        "original_query": "Can denosumab cause jaw necrosis?",
+        "expanded_queries": [
+            {
+                "query": "Does denosumab therapy increase the incidence of osteonecrosis of the jaw, a form of drug-induced avascular necrosis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can denosumab cause osteonecrosis of the jaw?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can denosumab, a RANK ligand inhibitor, cause jaw necrosis?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can denosumab cause osteonecrosis of the jaw as a drug-induced condition?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f37871c4010b4d7800000a",
+        "original_query": "What is DEXTR",
+        "expanded_queries": [
+            {
+                "query": "What is DEXTR, its function as a plasma expander, and its adverse reactions such as non-allergic hypersensitivity, specifically relating to Dextran 1?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Explore the clinical function of DEXTR as a plasma expander, detailing its adverse drug reactions, including non-allergic hypersensitivity and potential for pseudoallergic processes.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is DEXTR, its function as a plasma expander and macromolecular blood substitute, and its adverse reactions such as non-allergic hypersensitivity and drug reactions?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What is Dextran, its role as a plasma substitute, and its adverse effects like pseudoallergic reactions?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f85ec7c4010b4d78000052",
+        "original_query": "What is the most common surgical treatment for hydrocephalus?",
+        "expanded_queries": [
+            {
+                "query": "What is the most common surgical intervention for hydrocephalus?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the most common surgical procedure for hydrocephalus?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the most common operative procedure for congenital hydrocephalus?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.4
+            },
+            {
+                "query": "What is the most common operative procedure for hydrocephalus with a congenital malformation?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.1
+            }
+        ]
+    },
+    {
+        "query_id": "65d126471930410b1300002b",
+        "original_query": "Is Upadacitinib effective for Crohn’s Disease?",
+        "expanded_queries": [
+            {
+                "query": "Is Upadacitinib effective for Crohn disease?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the efficacy of Upadacitinib in managing active Crohn's disease?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is Upadacitinib effective for Morbus Crohn?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is Upadacitinib effective for moderate to severe Crohn's disease?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f0369bc4010b4d78000001",
+        "original_query": "Is melatonin beneficial in the treatment of in cerebral ischemia-reperfusion injury:",
+        "expanded_queries": [
+            {
+                "query": "Is melatonin (substance) effective in the treatment (regime/therapy) of brain ischaemia-reperfusion injury (morphologic abnormality), specifically its neuroprotective effects (effective protective ability):",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is melatonin (substance) effective in the treatment (regime/therapy) of brain ischaemia-reperfusion damage (morphologic abnormality):",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is melatonin (substance) effective in the therapeutics (regime/therapy) of cerebral ischaemia-reperfusion injury (morphologic abnormality):",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Is melatonin (substance) effective in the therapy (regime/therapy) of cerebral ischaemia-reperfusion injury (morphologic abnormality) and its impact on neuronal function (finding):",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f84b5ec4010b4d78000048",
+        "original_query": "Are Hemoglobin-Based Oxygen Carriers approved for human use?",
+        "expanded_queries": [
+            {
+                "query": "What is the regulatory approval status of Hemoglobin-Based Oxygen Carriers for human use, specifically in Homo sapiens, and what are their approved indications?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the regulatory approval status of Hemoglobin-Based Oxygen Carriers for human use, specifically in Homo sapiens, and what is their safety profile?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the regulatory approval status of Hemoglobin-Based Oxygen Carriers for human use, specifically in Homo sapiens, and their efficacy in treating oxygen deficiency?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the regulatory approval status of Hemoglobin-Based Oxygen Carriers for human application, specifically in Homo sapiens, and what are the approved uses in different human populations?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65cfa37c1930410b1300000d",
+        "original_query": "Gantenerumab was developed for treatment of which disease?",
+        "expanded_queries": [
+            {
+                "query": "Gantenerumab is indicated for the treatment of which neurological disorder, specifically focusing on progressive diseases of the central nervous system?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Gantenerumab is indicated for the therapy of which neurological disorder, such as Alzheimer's disease or other neurocognitive conditions?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Gantenerumab is indicated for the treatment of which neurodegenerative disorder or clinical condition?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Gantenerumab is indicated for the treatment of which clinical condition, considering its therapeutic role in neurological disorders?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65f70a55c4010b4d7800001b",
+        "original_query": "Please list the congenital fibrinogen disorders.",
+        "expanded_queries": [
+            {
+                "query": "Enumerate inherited genetic diseases of fibrinogen production, such as congenital afibrinogenemia and hypofibrinogenemia, and associated hemostatic disorders.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "List hereditary disorders of fibrinogen production, such as congenital afibrinogenemia and hypofibrinogenemia, and their impact on blood coagulation.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "List hereditary disorders of fibrinogen production, such as congenital afibrinogenemia and hypofibrinogenemia, and other congenital fibrinogen abnormalities.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Detail genetic conditions of fibrinogen synthesis, such as afibrinogenemia and hypofibrinogenemia, and other hereditary fibrinogen abnormalities.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65f82218c4010b4d7800003e",
+        "original_query": "What are the current indications for thalidomide?",
+        "expanded_queries": [
+            {
+                "query": "What are the current indications for thalidomide in the treatment of multiple myeloma?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the current indications for thalidomide in the context of inflammatory diseases?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the present reasons for thalidomide?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the current reasons for thalidomide, including its indications for oral dose forms and potential contraindications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65d1357c1930410b13000039",
+        "original_query": "What is the administration route of zavegepant?",
+        "expanded_queries": [
+            {
+                "query": "What is the route of administration for zavegepant?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the drug administration routes for zavegepant?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the administration pathway for zavegepant, including oral and nasal routes?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.6
+            },
+            {
+                "query": "What is the oral route of administration for zavegepant in patients with migraine?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65f59db8c4010b4d78000014",
+        "original_query": "Brunner's gland hamartoma (BGH) is often asymptomatic and so how is it usually diagnosed?",
+        "expanded_queries": [
+            {
+                "query": "How are asymptomatic Brunner's gland hamartomas (BGH) typically diagnosed?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "How are Brunner's gland hamartomas (BGH), specifically those affecting the duodenal submucosa, typically diagnosed when they present as asymptomatic?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "How are asymptomatic Brunner's gland hamartomas (BGH), which are lesions of the duodenal submucosa, usually diagnosed?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the diagnostic approaches for duodenal submucosa lesions like Brunner's gland hamartoma (BGH) when they are free of symptoms?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "65f86e06c4010b4d7800005a",
+        "original_query": "Is peritoneal dialysis the best option for infants with kidney failure?",
+        "expanded_queries": [
+            {
+                "query": "Is peritoneal dialysis the best choice for infants with kidney failure?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is continuous ambulatory peritoneal dialysis the optimal treatment for infants experiencing renal failure?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is peritoneal dialysis the best option for babies with renal failure and underdeveloped kidney function?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is peritoneal dialysis the best option for babies with end-stage renal disease?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65ce88b71930410b13000001",
+        "original_query": "Is Lecanemab approved for Alzheimer’s Disease?",
+        "expanded_queries": [
+            {
+                "query": "What is the approval status of Lecanemab for AD - Alzheimer's disease or Alzheimer's disease (disorder)?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is Lecanemab approved for Alzheimer dementia?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is Lecanemab approved for Alzheimer’s Disease, specifically for early-stage disease?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Is Lecanemab approved for Alzheimer’s Disease, a type of degenerative brain disorder?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65f5a3efc4010b4d78000017",
+        "original_query": "Can Ultrasonography be used to detect tumors in dogs and cats?",
+        "expanded_queries": [
+            {
+                "query": "Can ultrasound imaging detect benign and malignant skin cancers in domestic dogs and cats, including basal cell tumors and malignant melanoma?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Can Ultrasonography detect benign and malignant neoplasms in dogs and cats, such as basal cell tumors or bone neoplasms?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can Ultrasonography detect benign and malignant neoplasms in dogs and cats, considering potential skin cancers or anal gland neoplasms?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can Ultrasonography detect benign and malignant neoplasms in dogs and cats, specifically focusing on soft tissue tumors?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f82058c4010b4d7800003d",
+        "original_query": "What is the first line treatment for severe Plasmodium falciparum malaria?",
+        "expanded_queries": [
+            {
+                "query": "What is the primary therapeutic regimen for severe Falciparum malaria?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the primary therapeutic regimen for severe Plasmodium falciparum malaria, considering adjunctive therapies?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What is the primary therapeutic regimen for high grade Plasmodium falciparum malaria?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the primary therapeutic regimen for severe Plasmodium falciparum malaria, exploring options like Artemether-containing products?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.9
+            }
+        ]
+    }
+]

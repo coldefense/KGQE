@@ -1,0 +1,24 @@
+{
+  "original_query_concepts": [
+    {
+      "cui": "C1946408",
+      "text": "aspirin",
+      "relation_type": "original",
+      "expansion_type": "original_query_concepts",
+      "source": "query"
+    }
+  ],
+  "synonym_expansion": [],
+  "hierarchical_expansion": [],
+  "relational_path_expansion": [],
+  "expansion_statistics": {
+    "original_count": 1,
+    "synonym_count": 0,
+    "hierarchical_count": 0,
+    "relational_path_count": 0,
+    "total_expanded_count": 1
+  },
+  "expansion_method": "umls_local_db",
+  "umls_db_available": true,
+  "timestamp": "2025-09-01T16:45:16.947719"
+}

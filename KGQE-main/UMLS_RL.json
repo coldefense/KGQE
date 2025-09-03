@@ -1,0 +1,109 @@
+{
+  "synonym_expansion": {
+    "description": "Expand synonyms using terms under the same CUI and restrict to the same source abbreviation (SAB).",
+    "relation_types": [
+      {
+        "REL": "SY",
+        "RELA": null
+      },
+      {
+        "REL": "RO",
+        "RELA": "same_as"
+      },
+      {
+        "REL": "RO",
+        "RELA": "mapped_to"
+      }
+    ]
+  },
+  "hierarchical_expansion": {
+    "description": "Expand concepts through parent-child relationships using 'PAR' (parent), 'CHD' (child), and 'isa' (is-a).",
+    "relation_types": [
+      {
+        "REL": "PAR",
+        "RELA": null
+      },
+      {
+        "REL": "CHD",
+        "RELA": null
+      },
+      {
+        "REL": "RO",
+        "RELA": "isa"
+      }
+    ]
+  },
+  "relational_path_expansion": {
+    "description": "Expand through semantic relationships using specific meaningful RELA values (see below).",
+    "relation_types": [
+      {
+        "REL": "RO",
+        "RELA": "treated_by"
+      },
+      {
+        "REL": "RO",
+        "RELA": "may_treat"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_treatment"
+      },
+      {
+        "REL": "RO",
+        "RELA": "treated_with"
+      },
+      {
+        "REL": "RO",
+        "RELA": "diagnosed_by"
+      },
+      {
+        "REL": "RO",
+        "RELA": "may_be_diagnosed_by"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_finding"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_sign_or_symptom"
+      },
+      {
+        "REL": "RO",
+        "RELA": "caused_by"
+      },
+      {
+        "REL": "RO",
+        "RELA": "may_be_caused_by"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_causative_agent"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_risk_factor"
+      },
+      {
+        "REL": "RO",
+        "RELA": "precedes"
+      },
+      {
+        "REL": "RO",
+        "RELA": "result_of"
+      },
+      {
+        "REL": "RO",
+        "RELA": "occurs_in"
+      },
+      {
+        "REL": "RO",
+        "RELA": "has_location"
+      },
+      {
+        "REL": "RO",
+        "RELA": "part_of"
+      }
+    ]
+  }
+}

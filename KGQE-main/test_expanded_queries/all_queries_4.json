@@ -1,0 +1,2212 @@
+[
+    {
+        "query_id": "65cfae831930410b13000015",
+        "original_query": "What is the use of P85-Ab?",
+        "expanded_queries": [
+            {
+                "query": "What is the diagnostic utility of P85-Ab in cancer?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the use of P85-Ab as a biomarker?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the use of P85-Ab in disease detection?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the use of P85-Ab in diagnostics?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "662fc44b187cba990d000015",
+        "original_query": "What are the indicated prophylaxis treatments for acute cholinergic syndrome secondary to irinotecan?",
+        "expanded_queries": [
+            {
+                "query": "What are the indicated prophylaxis treatments for acute cholinergic syndrome secondary to irinotecan, specifically focusing on atropine and muscarinic receptor antagonists?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the indicated prophylaxis treatments for acute cholinergic syndrome, a type of irinotecan-induced toxicity, specifically focusing on atropine and other anticholinergic agents?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the indicated prophylaxis treatments for acute cholinergic syndrome secondary to irinotecan, specifically focusing on atropine and its dosage regimens?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the indicated prophylaxis treatments for acute cholinergic syndrome secondary to irinotecan, specifically focusing on atropine and management of gastrointestinal side effects?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "662cf81b187cba990d000001",
+        "original_query": "What is the function of FAM134B (also called JK-1, RETREG1)?",
+        "expanded_queries": [
+            {
+                "query": "What is the role of FAM134B (also known as JK-1, RETREG1)?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the biological activity of FAM134B (also known as JK-1, RETREG1)?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the function of FAM134B (JK-1, RETREG1) in relation to autophagy and ER stress?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the physiological role and impact of FAM134B (JK-1, RETREG1) on endoplasmic reticulum quality control and cell survival?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "661688cefdcbea915f000053",
+        "original_query": "What cancers are associated with human papilloma virus?",
+        "expanded_queries": [
+            {
+                "query": "What cancers are associated with human papilloma virus and its oncogenic genotypes?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Which neoplastic diseases correlate with human papillomavirus infection?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What malignancies are linked to human papilloma virus?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What malignancies, like anal cancer, are linked to human papillomavirus, and what are their viral risk factors?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "662fdb1e187cba990d000019",
+        "original_query": "What is the role of the transcription factor activator protein 2 (AP-2) alpha (TFAP2A) in tumor formation and metastasis?",
+        "expanded_queries": [
+            {
+                "query": "What is the function of the transcription factor activator protein 2 (AP-2) alpha (TFAP2A) in tumorigenesis and cancer spread?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the role of the transcription factor AP-2 alpha (TFAP2A) in neoplastic progression and cancer dissemination, focusing on its transcriptional activity?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the involvement of the transcription factor activator protein 2 (AP-2) alpha (TFAP2A) in neoplastic development and cancer cell dissemination?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the role of the transcription factor activator protein 2 (AP-2) alpha (TFAP2A) in tumor formation and metastasis, and its association with epithelial-mesenchymal transition?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "66300f53187cba990d00001d",
+        "original_query": "Which vaccines are safe to be administered for all pregnancies?",
+        "expanded_queries": [
+            {
+                "query": "What immunizations are safe for administration throughout all stages of pregnancy, particularly those recommended by public health authorities?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which preventative inoculations are deemed safe for pregnant individuals across all trimesters?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What maternal vaccinations are safe during pregnancy, including inactivated influenza and Tdap vaccines?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "Which vaccines are safe for pregnant women, focusing on efficacy and safety profiles in obstetrics?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "65d36e761930410b13000044",
+        "original_query": "What is the use of lebrikizumab?",
+        "expanded_queries": [
+            {
+                "query": "What are the approved uses for lebrikizumab, an IL-13 targeted therapy, in managing severe eczema?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the indications for lebrikizumab, an IL-13 inhibitor, in atopic dermatitis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the indications for lebrikizumab, an IL-13 inhibitor, and its use in specific dermatological conditions?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the indications for lebrikizumab, an IL-13 inhibitor, and its mechanism of action in inflammatory diseases?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662fc981187cba990d000018",
+        "original_query": "Is CT colonography a cost-effective test for colorectal cancer screening?",
+        "expanded_queries": [
+            {
+                "query": "What is the comparative cost-effectiveness of CT colonography versus colonoscopy for colorectal cancer screening in average-risk individuals?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is virtual colonoscopy a cost-effective test for colorectal cancer screening in average-risk populations?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is CT colonography a cost-effective test for colorectal cancer screening in average-risk populations for detecting advanced adenomas?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is CT colonography a cost-effective test for colorectal cancer screening in average-risk populations, considering patient compliance and radiation exposure?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662cf888187cba990d000002",
+        "original_query": "is Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic vasculitis that affects large blood vessels.",
+        "expanded_queries": [
+            {
+                "query": "Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic vasculitis that affects large blood vessels and is associated with hepatitis C, with particular impact on the kidney.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic vasculitis that affects large blood vessels and is associated with hepatitis C, often presenting with purpura and neuropathy.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic inflammation of the vasculature affecting large arteries and is associated with hepatitis C.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic inflammatory disease affecting medium-sized and large blood vessels, and its association with hepatitis C infection.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "66155e7dfdcbea915f00004c",
+        "original_query": "Consequences for the newborn of infection by Zika virus during pregnancy.",
+        "expanded_queries": [
+            {
+                "query": "Congenital Zika syndrome outcomes for the newborn following maternal infection during pregnancy.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Consequences for the newborn of infection by Zika virus during pregnancy, including microcephaly.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Newborn outcomes following maternal Zika virus infection during gestation.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Consequences for infants born to mothers infected with Zika virus during pregnancy, specifically congenital abnormalities.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "66302090187cba990d00002a",
+        "original_query": "Which are the key transcription factors known to drive glioma progression and therapy resistance?",
+        "expanded_queries": [
+            {
+                "query": "What are the pivotal transcription factors associated with glioblastoma tumor advancement and drug refractoriness, including their roles in cellular plasticity?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the essential transcription factors implicated in glioblastoma advancement and treatment resistance?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the key transcription factors (e.g., master regulators) that drive glioma progression and therapy resistance?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the principal transcription factors identified to promote brain tumor progression and therapeutic refractoriness?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "662e29f9187cba990d00000a",
+        "original_query": "What are the genotypes of Japanese Encephalitis Virus (JEV)?",
+        "expanded_queries": [
+            {
+                "query": "What are the viral taxonomy and molecular genotypes of the Japanese Encephalitis Virus (JEV), encompassing its flavivirus family, specific clades, and serological typing of isolates?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the viral classifications and genotypes of the Japanese Encephalitis Virus (JEV), including its flavivirus family, specific clades, and geographical distribution of strains?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the viral taxonomy and genotypic variations of the Japanese Encephalitis Virus (JEV), including its flavivirus family and specific clades?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the viral classifications and genotypes of the Japanese Encephalitis Virus (JEV), including its flavivirus family, specific clades, and phylogenetic relationships among different JEV strains?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "65d373151930410b13000048",
+        "original_query": "What medication were tested in the TRICOTEL trial?",
+        "expanded_queries": [
+            {
+                "query": "What active pharmaceutical ingredients were investigated in the TRICOTEL trial, and what were their therapeutic indications?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What medicinal agents were evaluated in the TRICOTEL trial?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which chemical entities were examined in the TRICOTEL trial?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What pharmaceutical compounds, including their mechanisms of action, were investigated in the TRICOTEL trial?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "66214ff0b9f8b89d7e000006",
+        "original_query": "What are the most frequent side effects of regorafenib?",
+        "expanded_queries": [
+            {
+                "query": "What are the most frequent adverse events of regorafenib?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the most common toxicities of regorafenib?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the most frequent undesirable effects of regorafenib, particularly gastrointestinal?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the most frequent adverse drug reactions of regorafenib, focusing on dermatological effects?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662cf8db187cba990d000003",
+        "original_query": "Is Periostin a novel biomarker of TH2-driven asthma?",
+        "expanded_queries": [
+            {
+                "query": "Is Periostin a novel prognostic marker for persistent TH2-driven asthma in pediatric patients?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is Periostin a novel biomarker of TH2-driven asthma, specifically eosinophilic asthma, in pediatric patients?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is Periostin a novel biomarker of TH2-driven asthma and its association with airway remodeling in pediatric patients?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is Periostin a novel indicator of TH2-driven asthma in pediatric patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "66168a89fdcbea915f000054",
+        "original_query": "Burkitt lymphoma and Epstein-Barr virus.",
+        "expanded_queries": [
+            {
+                "query": "African B-cell lymphoma subtypes and Epstein-Barr virus infection pathogenesis mechanisms, targeting c-MYC in neoplastic B-cells.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "African B-cell lymphoma and Epstein-Barr virus infection pathogenesis mechanisms, targeting c-MYC, including studies on cellular signaling pathways.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "African B-cell lymphoma and Epstein-Barr virus infection pathogenesis mechanisms, targeting c-MYC, with a focus on epigenetic modifications.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "African B-cell lymphoma and Epstein-Barr virus infection pathogenesis mechanisms, targeting c-MYC, in the context of host immune response.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "663020de187cba990d00002c",
+        "original_query": "What tumor suppressor genes are commonly affected by glioblastoma mutations or deletions?",
+        "expanded_queries": [
+            {
+                "query": "Determine key tumor suppressor genes, such as RB1, frequently involved in glioblastoma via acquired mutations, gene loss, or transcriptional inactivation, and their effect on DNA repair mechanisms.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Identify tumor suppressor genes, including critical regulators of cell growth, commonly implicated in glioblastoma through somatic mutations, copy number variations, or epigenetic silencing.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Identify tumor suppressor genes commonly implicated in glioblastoma through somatic mutations, copy number variations, or epigenetic silencing, focusing on TP53 and PTEN.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Pinpoint tumor suppressor genes consistently associated with glioblastoma by genetic alterations, chromosomal deletions, or transcriptional inactivation.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "6630211d187cba990d00002d",
+        "original_query": "Is there an association between specific genotypes and the risk of ASD for Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "Is there a genotype-phenotype correlation linking specific genetic variations, such as DMD gene mutations, to the risk of Autism Spectrum Disorder in individuals with Duchenne Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What is the association between specific genotypes, including DMD gene mutations (a cause of Duchenne Muscular Dystrophy), and the risk of Autism Spectrum Disorder?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is there an association between specific genotypes, particularly mutations in the DMD gene, and the risk of ASD for Duchenne Muscular Dystrophy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is there a correlation between specific genetic markers and the risk of Autism Spectrum Disorder in Duchenne Muscular Dystrophy patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d144b81930410b13000041",
+        "original_query": "Coffee Bean Sign is characteristic to which disease?",
+        "expanded_queries": [
+            {
+                "query": "Coffee Bean Sign in imaging is characteristic to which disease?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What disease is associated with the Coffee Bean Sign appearance?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "In which pathological condition is the Coffee Bean Sign a distinguishing feature?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What specific type of disease exhibits the Coffee Bean Sign morphology?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "662fc351187cba990d000014",
+        "original_query": "What role does epiregulin and amphiregulin play in the use of EGFR inhibitors for colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "What is the role of epiregulin and amphiregulin, both ligands for EGFR, in therapeutic response to EGFR inhibitors for colorectal adenocarcinoma, and what are the implications for resistance, particularly in the context of specific mutations like KRAS or BRAF?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the function of epiregulin and amphiregulin, as ligands for the Epidermal Growth Factor Receptor (EGFR), in the therapeutic efficacy of EGFR inhibitors for colorectal adenocarcinoma, and how do these growth factors contribute to treatment resistance, especially with specific genetic alterations such as EGFR mutations or amplification?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the function of epiregulin and amphiregulin, as EGFR ligands, in treatment outcomes with EGFR-targeting therapies for colorectal cancer, and what are the implications for acquired resistance mechanisms, especially concerning specific genetic alterations?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the role of epiregulin and amphiregulin, both ligands for EGFR, in therapeutic response to EGFR inhibitors for colorectal adenocarcinoma, and what are the implications for resistance, particularly in the context of specific mutations, and what are the downstream signaling pathways activated by these ligands?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "662cfc88187cba990d000008",
+        "original_query": "What process does tRNA nucleotidyl transferase 1 (TRNT1)  catalyze?",
+        "expanded_queries": [
+            {
+                "query": "What biochemical reaction is catalyzed by tRNA nucleotidyl transferase 1 (TRNT1)?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What enzymatic activity does tRNA nucleotidyl transferase 1 (TRNT1) perform?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What catalytic activity is associated with tRNA nucleotidyl transferase 1 (TRNT1) in the context of RNA processing?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What process does tRNA nucleotidyl transferase 1 (TRNT1) catalyze in RNA repair?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "6614f810fdcbea915f000043",
+        "original_query": "What are the causes for heart and lung transplantation in children?",
+        "expanded_queries": [
+            {
+                "query": "What are the indications for pediatric cardiac and pulmonary allotransplantation, focusing on congenital anomalies and primary pulmonary diseases?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the indications for cardiac and pulmonary allotransplantation in pediatric patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the causes for single and combined heart-lung transplantation in pediatric patients with end-stage cardiac or pulmonary disease?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are the leading causes and associated comorbidities for heart and lung transplantation in children?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "662edc6f187cba990d00000c",
+        "original_query": "Can enhancer-promoter interactions form independently of genomic distance?",
+        "expanded_queries": [
+            {
+                "query": "Can distal regulatory elements like enhancers and promoters interact independently of chromosomal proximity?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can cis-regulatory element interactions form independently of chromosomal proximity in the context of gene regulation?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Can enhancer-promoter interactions form independently of chromosomal proximity?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Do enhancer-promoter loops form irrespective of spatial proximity, influencing transcriptional regulation?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66300d3e187cba990d00001b",
+        "original_query": "What is the prevalence of intellectual developmental disorders in Becker Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What is the prevalence of intellectual developmental disorders, including specific cognitive deficits, and associated neurodevelopmental abnormalities in Becker Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the prevalence of intellectual developmental disorders and associated neurodevelopmental abnormalities, such as ADHD and learning disabilities, in Becker Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the prevalence of intellectual developmental disorders and associated neurodevelopmental abnormalities, including autism spectrum disorder, in Becker Muscular Dystrophy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the incidence of cognitive impairment and related neurodevelopmental deviations, including attention deficit hyperactivity disorder, in Becker Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "65cfdf1c1930410b13000028",
+        "original_query": "Mutation of which gene was implicated in Disabling pansclerotic morphea?",
+        "expanded_queries": [
+            {
+                "query": "What genetic mutations associated with fibrotic processes, such as aberrant TGF-beta signaling and extracellular matrix remodeling, are implicated in the pathogenesis of disabling scleroderma morphea and its phenotypic manifestations?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What genetic mutations related to fibrotic pathways, such as TGF-beta signaling and abnormal collagen deposition, are implicated in the pathogenesis of disabling scleroderma morphea?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Which genetic variants affecting fibrotic cascades, including TGF-beta pathway dysregulation and altered matrix metalloproteinase activity, are implicated in the pathogenesis of severe scleroderma morphea?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What genetic mutations in signaling pathways, including TGF-beta signaling and its downstream effectors, are implicated in the pathogenesis of morphea, a form of localized scleroderma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "662fc122187cba990d000012",
+        "original_query": "Does physical exercise reduce the risk of recurrence from colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Does exercise influence the chance of colorectal cancer recurrence in patients with stage III disease?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Does exercise influence the chance of colorectal cancer recurrence and overall survival?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does exercise influence the chance of colorectal cancer recurrence after surgical resection?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does physical activity affect the likelihood of metastatic colorectal cancer recurrence?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "662a4b08b9f8b89d7e00000b",
+        "original_query": "Oxysterol is produced by the oxidation of what waxy, fat-like substance made in the liver?",
+        "expanded_queries": [
+            {
+                "query": "Oxysterol is produced by the oxidation of what waxy, fat-like substance made in the liver, specifically related to cholesterol metabolism?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Oxysterol is produced by the oxidation of what waxy, fat-like substance made in the liver, considering its role in atherosclerosis?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What lipid substance, characterized as waxy and fat-like, undergoes oxidation in the liver to yield oxysterols?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Oxysterol is produced by the oxidation of what lipidoid substance synthesized in the liver?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65f84c78c4010b4d78000049",
+        "original_query": "Is bowel transplantation commonly performed in patients with severe gastrointestinal disease?",
+        "expanded_queries": [
+            {
+                "query": "Are intestinal transplants frequently indicated for patients with severe enteric disorders, particularly refractory Crohn's disease or ulcerative colitis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is small intestine transplantation commonly performed in patients with severe GI tract disease, including total parenteral nutrition dependence?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is intestinal allotransplantation frequently performed in patients with severe GI pathology?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "How often is gut organ transplantation utilized for individuals with critical enteric dysfunction?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "6630154c187cba990d000021",
+        "original_query": "Which chromosome is most commonly affected by loss of heterozygosity in glioblastoma?",
+        "expanded_queries": [
+            {
+                "query": "Which chromosomal locus experiences the highest frequency of allelic loss in glioblastoma, particularly in tumor suppressor genes and their impact on patient prognosis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Which chromosome is most commonly affected by loss of heterozygosity in glioblastoma, specifically in tumor suppressor genes like PTEN or TP53?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which chromosome is most commonly affected by loss of heterozygosity in glioblastoma, specifically in tumor suppressor genes and their role in GBM progression?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Which chromosome is most commonly affected by loss of heterozygosity in glioblastoma, specifically in tumor suppressor genes and associated signaling pathways?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "663023f3187cba990d000030",
+        "original_query": "What is KineDMD?",
+        "expanded_queries": [
+            {
+                "query": "What is KineDMD, a system for kinematic data or a diagnostic marker for degenerative diseases?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is KineDMD, a method for assessing motion or a specific neurological condition?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is KineDMD, and its application in musculoskeletal disorders?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "What is KineDMD, exploring its role in rehabilitative medicine or diagnostic imaging?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "65d12a181930410b1300002f",
+        "original_query": "Can fluoroquinolones be used for patient with myasthenia gravis?",
+        "expanded_queries": [
+            {
+                "query": "Are specific fluoroquinolone agents safe and indicated for myasthenia gravis patients, exploring their effects on acetylcholine receptors and the possibility of antibiotic-induced myasthenic exacerbation?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Are fluoroquinolone antibiotics safe and indicated for individuals with myasthenia gravis, considering their impact on acetylcholine receptors and the risk of exacerbating symptoms?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Are fluoroquinolone antibiotics safe and indicated for individuals with myasthenia gravis, considering their impact on acetylcholine receptors and potential for neuromuscular blockade?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Are fluoroquinolone antimicrobials safe and indicated for individuals with myasthenia gravis, considering their impact on acetylcholine receptors?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66099eb9fdcbea915f000026",
+        "original_query": "Are BRAF V600E mutation associated to worse prognosis in colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "Does the BRAF V600E mutation associate with detrimental outcomes in patients with colorectal adenocarcinoma, and does it influence overall survival, particularly in metastatic settings, and what is the predictive value of this marker for immunotherapy efficacy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Is the BRAF V600E alteration linked to poor prognosis in individuals with colorectal adenocarcinoma, and does it impact overall survival rates, particularly in metastatic disease, considering therapeutic strategies targeting this mutation?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Does the BRAF V600E variant correlate with unfavorable prognosis in individuals diagnosed with colorectal adenocarcinoma, and does it influence overall survival, particularly in stages of distant metastasis?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Is the BRAF V600E alteration linked to poor prognosis in individuals with colorectal adenocarcinoma, and does it impact overall survival rates, particularly in metastatic disease, and what is its association with microsatellite instability status?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662cfadc187cba990d000006",
+        "original_query": "Circular RNAs (circRNAs) are a distinct family of RNAs, how are they derived?",
+        "expanded_queries": [
+            {
+                "query": "What is the biogenesis of covalently closed RNA molecules (circRNAs), specifically through back-splicing mechanisms?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Circular RNAs (circRNAs) are a distinct family of RNAs, how are they derived through back-splicing?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Circular RNAs (circRNAs) are a distinct family of RNAs, how are they derived from precursor mRNA (pre-mRNA)?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Circular RNAs (circRNAs) are a unique class of nucleic acids, what is their biogenesis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "66169f9bfdcbea915f000057",
+        "original_query": "Transgender identity and mortality.",
+        "expanded_queries": [
+            {
+                "query": "Transgender identity and mortality risk factors, including suicidality.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Transgender identity and mortality risk factors, examining socioeconomic disparities and violence.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Transgender identity and mortality risk factors, considering healthcare access.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Gender identity and premature death risk factors.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.2
+            }
+        ]
+    },
+    {
+        "query_id": "663016bb187cba990d000023",
+        "original_query": "Which genetic alteration is most commonly associated with the classical subtype of glioblastoma?",
+        "expanded_queries": [
+            {
+                "query": "What gene mutation is most frequently associated with the classic subtype of glioblastoma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What specific genomic aberration is most frequently linked to the classic glioblastoma subtype, a grade IV astrocytoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Which genomic alteration is most commonly implicated in the classic phenotype of glioblastoma?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Which gene mutation is most commonly implicated in the classic phenotype of glioblastoma, specifically concerning EGFR amplification?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "66302487187cba990d000031",
+        "original_query": "What is PUL-2 in Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What is PUL-2's connection to dystrophin gene defects and their phenotypic expression in Duchenne Muscular Dystrophy, considering novel therapeutic targets?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is PUL-2's association with dystrophin gene mutations and exon skipping in Duchenne Muscular Dystrophy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is PUL-2's association with dystrophin gene mutations, muscle pathology, and Duchenne Muscular Dystrophy progression?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Exploring the role of PUL-2 in dystrophin gene mutations and their impact on muscle fiber integrity in Duchenne Muscular Dystrophy.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "65cfac201930410b13000013",
+        "original_query": "What is the mechanism of action of Mezigdomide?",
+        "expanded_queries": [
+            {
+                "query": "What is the mechanism of action of Mezigdomide, including its pharmacodynamics?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Exploring the pharmacological mechanism of action of Mezigdomide and its target interactions.",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Investigating the molecular and cellular mechanisms underlying Mezigdomide's therapeutic efficacy.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "How does Mezigdomide exert its therapeutic effect?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099907fdcbea915f000015",
+        "original_query": "What is the average median survival for advanced colorectal cancer patients?",
+        "expanded_queries": [
+            {
+                "query": "What is the average median survival for stage IV colon adenocarcinoma patients, also known as advanced colorectal carcinoma?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What is the average median survival for metastatic colon cancer patients, a subtype of colorectal carcinoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.8
+            },
+            {
+                "query": "What is the average median survival for advanced colorectal adenocarcinoma patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the median survival rate for stage IV colon adenocarcinoma patients?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "662cfa24187cba990d000005",
+        "original_query": "What is the function of the mTORC1 kinase?",
+        "expanded_queries": [
+            {
+                "query": "What is the role of the mTORC1 kinase in anabolic processes and cellular proliferation?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the role of the mTORC1 complex?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the function of the mTORC1 kinase and its impact on cellular signaling pathways?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the function of the mTORC1 kinase, a key regulator of protein synthesis?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "6616a122fdcbea915f000058",
+        "original_query": "Has statin use been associated with a higher risk of dementia?",
+        "expanded_queries": [
+            {
+                "query": "Are HMG-CoA reductase inhibitors associated with an increased risk of neurocognitive decline or Alzheimer's disease advancement?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Do statins increase the risk of neurocognitive deficits or dementia, specifically Alzheimer's disease advancement, and what is the molecular mechanism involved in this potential adverse effect?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Do HMG-CoA reductase inhibitors increase the risk of neurodegenerative diseases or dementia, specifically Alzheimer's disease progression, in older adults?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Do HMG-CoA reductase inhibitors increase the risk of cognitive impairment or dementia, specifically Alzheimer's disease progression, particularly in individuals with hyperlipidemia?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "6630254b187cba990d000032",
+        "original_query": "Is DNA methylation always associated with gene silencing?",
+        "expanded_queries": [
+            {
+                "query": "Is DNA methylation, a crucial epigenetic mechanism, universally associated with the inactivation of gene expression?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Is 5-methylcytosine modification, a key epigenetic alteration, consistently correlated with transcriptional repression?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Does 5-methylcytosine, an epigenetic marker, consistently induce gene silencing, particularly in regulatory sequences?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does DNA methylation, an epigenetic process, invariably lead to gene suppression?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "66302174187cba990d00002e",
+        "original_query": "Are there any digital biomarkers for Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What are the digital markers for Duchenne Muscular Dystrophy?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Are there any digital indicators for Duchenne Muscular Dystrophy?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What digital biomarkers can be used to monitor progression in Duchenne Muscular Dystrophy patients?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Are there any digital biomarkers for Duchenne Muscular Dystrophy considering muscle strength and functional mobility?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd2681930410b1300001e",
+        "original_query": "How should Insulin icodec be administered?",
+        "expanded_queries": [
+            {
+                "query": "What are the subcutaneous administration protocols for long-acting insulin icodec?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the administration guidelines for subcutaneous insulin icodec?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the administration protocols for insulin icodec?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the administration guidelines for long-acting insulin icodec?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099ba9fdcbea915f000022",
+        "original_query": "Is FOLFIRI plus Aflibercept a cost-effective treatment in patients with advanced colorectal caner?",
+        "expanded_queries": [
+            {
+                "query": "Is FOLFOXIRI plus Aflibercept a cost-effective treatment in patients with advanced colorectal cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is FOLFIRI plus Aflibercept a cost-effective regimen for advanced colorectal cancer, specifically in the metastatic setting?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is FOLFIRI plus Aflibercept a cost-effective treatment for late-stage colorectal adenocarcinoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the cost-effectiveness of FOLFIRI plus Aflibercept in patients with metastatic colorectal cancer receiving first-line therapy?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "662cf96f187cba990d000004",
+        "original_query": "Please list some treatment options for bone marrow edema syndrome,",
+        "expanded_queries": [
+            {
+                "query": "Please list some management strategies for bone marrow edema, including pharmacological and physical therapy interventions for this condition,",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Please list some therapeutic options for bone marrow edema syndrome, considering pain management and inflammation reduction,",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Kindly enumerate some treatment modalities for bone marrow edema syndrome,",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Please list some management options for bone marrow edema syndrome,",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "66150639fdcbea915f000047",
+        "original_query": "What is the immediate treatment after a sexual assault?",
+        "expanded_queries": [
+            {
+                "query": "What are the immediate medical interventions and post-exposure prophylaxis for sexual assault victims, including specific prophylactic regimens?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "What are the immediate clinical interventions and post-exposure prophylaxis following sexual assault, including management of potential STIs and PEP guidelines?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the immediate medical interventions, including empirical antibiotic therapy and post-exposure prophylaxis, following sexual assault?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the immediate medical interventions and post-exposure prophylaxis following sexual assault, considering evidence of transmission of infectious diseases?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.6
+            }
+        ]
+    },
+    {
+        "query_id": "6630562c187cba990d000036",
+        "original_query": "What is the potential role of the tumor microenvironment and factors like stem cells in contributing to the recurrence of glioblastoma?",
+        "expanded_queries": [
+            {
+                "query": "Exploring the impact of the tumor microenvironment, its cellular constituents like glioblastoma stem cells (a hyponym), and their niche interactions on glioblastoma recurrence and therapeutic outcomes.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the potential role of the tumor microenvironment and its cellular components, such as glioblastoma stem cells (a hyponym), in contributing to the recurrence of glioblastoma, particularly regarding therapy resistance?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the potential role of the tumor microenvironment and its cellular components, such as glioblastoma stem cells (a hyponym), in contributing to the recurrence of glioblastoma, focusing on immune evasion mechanisms?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "How do the tumor microenvironment and its cellular components, including glioblastoma stem cells (a hyponym), influence the relapse of glioblastoma through various signaling pathways?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "663020d7187cba990d00002b",
+        "original_query": "Is there an association between specific genotypes and the risk of ADHD for Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "Is there a link between particular genetic markers and ADHD susceptibility in Duchenne Muscular Dystrophy patients?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the relationship between specific genetic variations and the likelihood of developing ADHD in individuals with Duchenne Muscular Dystrophy?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Are specific alleles associated with increased ADHD risk in Duchenne Muscular Dystrophy, a neuromuscular disorder?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Is there an association between specific genotypes and the risk of ADHD for Duchenne Muscular Dystrophy, particularly regarding genetic modifiers of disease progression?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65cfd8551930410b13000023",
+        "original_query": "Is vemurafenib–cobimetinib promising for craniopharyngioma?",
+        "expanded_queries": [
+            {
+                "query": "What is the therapeutic potential of vemurafenib, a BRAF inhibitor, and cobimetinib, a MEK inhibitor, in the treatment of BRAF-mutated craniopharyngioma, and what are the associated adverse events?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the treatment efficacy of the BRAF inhibitor vemurafenib with the MEK inhibitor cobimetinib for BRAF-mutated craniopharyngioma?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the therapeutic potential of the BRAF inhibitor vemurafenib combined with the MEK inhibitor cobimetinib for BRAF-mutated craniopharyngioma, considering patient-reported outcomes?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the treatment efficacy of the BRAF inhibitor vemurafenib in combination with the MEK inhibitor cobimetinib for BRAF-altered craniopharyngioma, particularly in pediatric populations?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "66214db9b9f8b89d7e000004",
+        "original_query": "What is the molecular mechanism by which Bacteroides Fragilis is associated to colorectal cancer development?",
+        "expanded_queries": [
+            {
+                "query": "What is the molecular pathway by which Bacteroides Fragilis is linked to colorectal cancer tumorigenesis, focusing on metabolite production such as short-chain fatty acids and host immune response modulation?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the molecular pathway by which Bacteroides Fragilis is linked to colorectal cancer tumorigenesis, focusing on metabolite production, host immune response, and specific oncogenic signaling pathways like Wnt?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the molecular pathway by which Bacteroides Fragilis, a commensal bacterium, is linked to colorectal cancer tumorigenesis, focusing on metabolite production and host immune response, including inflammatory cytokines?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the molecular pathway by which Bacteroides Fragilis is linked to colorectal cancer tumorigenesis, focusing on metabolite production, host immune response, and the intestinal barrier function?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662cfbf5187cba990d000007",
+        "original_query": "Where in the body would the globus pallidus be found?",
+        "expanded_queries": [
+            {
+                "query": "What is the anatomical location of the globus pallidus, a subdivision of the lentiform nucleus and a component of the basal ganglia?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the precise situs of the globus pallidus, a component of the basal ganglia?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the topographic position of the globus pallidus, an element of the striatum within the basal ganglia?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the anatomical location of the globus pallidus, a component of the basal ganglia, and its relation to the internal capsule?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66151045fdcbea915f000048",
+        "original_query": "What is the approximate prevalence of autoimmune diseases?",
+        "expanded_queries": [
+            {
+                "query": "What is the approximate incidence of autoimmune disorders?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the approximate burden of immune-mediated conditions?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What is the approximate prevalence of specific autoimmune diseases like rheumatoid arthritis?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.4
+            },
+            {
+                "query": "What is the approximate prevalence of autoimmune diseases in Type 1 Diabetes?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.0
+            }
+        ]
+    },
+    {
+        "query_id": "662ee24a187cba990d00000d",
+        "original_query": "What is the role of Isocitrate dehydrogenase (IDH) mutations in glioma?",
+        "expanded_queries": [
+            {
+                "query": "What is the role of IDH gene mutations in glioma, particularly regarding molecular subtypes, therapeutic targets, and patient prognosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the role of IDH gene mutations in glioma, particularly regarding molecular subtypes, therapeutic targets, and their impact on cellular metabolism?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the impact of mutations in the IDH gene on astrocytomas and oligodendrogliomas, particularly in relation to oncological pathways and targeted therapies?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the significance of IDH gene alterations in glial neoplasms, focusing on their role in molecular subtyping, therapeutic targeting, and clinical outcomes?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            }
+        ]
+    },
+    {
+        "query_id": "66301fcb187cba990d000029",
+        "original_query": "Is there an association between specific genotypes and the risk of neurodevelopmental disorders for Becker Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What is the link between specific DMD gene mutations and the incidence of neurodevelopmental impairments, such as learning disabilities, in Becker Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is there an association between specific genotypes and the risk of neurodevelopmental disorders for Becker Muscular Dystrophy, specifically concerning cognitive function?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Is there an association between specific genotypes and the risk of neurodevelopmental disorders, such as intellectual disability, for Becker Muscular Dystrophy?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Exploring the relationship between specific genotypes and the risk of neurodevelopmental phenotypes, including motor and cognitive deficits, in Becker Muscular Dystrophy.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "65d375b31930410b1300004b",
+        "original_query": "What medication are included in the Juvisync pill?",
+        "expanded_queries": [
+            {
+                "query": "What active pharmaceutical ingredients are contained in the Juvisync tablet?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the individual drug substances within the Juvisync formulation?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the specific drug components of the Juvisync medication?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What constituents comprise the Juvisync compound medication?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66214cc6b9f8b89d7e000003",
+        "original_query": "Is fish intake a protective factor against colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Does regular fish consumption offer protection against adenocarcinomas of the colon and rectum?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is fish consumption a preventive measure for colon cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does increased intake of fatty fish like salmon protect against distal colon cancer?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Is fish intake a protective factor against colorectal cancer, specifically in relation to stage III disease?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.4
+            }
+        ]
+    },
+    {
+        "query_id": "6616b259fdcbea915f00005a",
+        "original_query": "What is the exposome?",
+        "expanded_queries": [
+            {
+                "query": "Explain the comprehensive exposome, encompassing intrinsic and extrinsic factors, and their molecular and physiological consequences on disease.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Define the total exposome, including internal and external determinants, and their health effects on specific biological pathways.",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Define the total exposome, including internal and external determinants, and their health effects on chronic disease development.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Define the total exposome, including internal and external determinants, their health effects, and molecular mechanisms.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "66156200fdcbea915f00004d",
+        "original_query": "What is the gold standard for a diagnosis of narcolepsy?",
+        "expanded_queries": [
+            {
+                "query": "What is the conclusive diagnostic evaluation for Type 1 narcolepsy with cataplexy, including cerebrospinal fluid hypocretin-1 levels and HLA-DQB1 typing?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the definitive diagnostic test for narcolepsy, a disorder of excessive daytime sleepiness with cataplexy, including hypocretin-1 levels and polysomnography results?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the definitive diagnostic test for narcolepsy with cataplexy, including hypocretin-1 levels and multiple sleep latency testing (MSLT) findings?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the conclusive diagnostic method for narcolepsy characterized by cataplexy, incorporating cerebrospinal fluid hypocretin-1 measurements?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "6630390b187cba990d000035",
+        "original_query": "Which receptor tyrosine kinase is commonly mutated or amplified in pediatric glioma cases?",
+        "expanded_queries": [
+            {
+                "query": "Which receptor tyrosine kinases exhibit common mutations or amplifications in pediatric glioma, and what are their associated signaling pathways and potential therapeutic vulnerabilities?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Which receptor tyrosine kinase pathways, like EGFR or PDGFRA, are commonly mutated or amplified in pediatric glioma cases?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What receptor tyrosine kinase pathways are commonly dysregulated through mutation or copy number gain in pediatric gliomas?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Which RTK is frequently altered by mutation or amplification in childhood brain tumors?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "66300c23187cba990d00001a",
+        "original_query": "Can procalcitonin be used as a predictor for mortality in paediatric sepsis?",
+        "expanded_queries": [
+            {
+                "query": "Can procalcitonin levels predict mortality in pediatric sepsis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "Does serum procalcitonin predict fatality in pediatric sepsis cases?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Can serum procalcitonin levels predict mortality in pediatric sepsis and severity scores?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Can PCT levels predict mortality in pediatric sepsis, including severe sepsis outcomes?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "66214c5db9f8b89d7e000002",
+        "original_query": "What is the race with the highest incidence of colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "What is the ethnic group with the highest incidence of colorectal adenocarcinoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Which ancestral group exhibits the highest prevalence of colon cancer?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "What demographic with the highest occurrence of colorectal cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "What is the ethnic group with the highest incidence of colorectal cancer, considering genetic predispositions?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.7
+            }
+        ]
+    },
+    {
+        "query_id": "662cfd21187cba990d000009",
+        "original_query": "LRP6 is a member of what  superfamily of cell-surface receptors?",
+        "expanded_queries": [
+            {
+                "query": "LRP6 is a member of what superfamily of cell-surface receptors involved in Wnt signaling?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "To which superfamily of cell surface receptors, specifically those involved in signal transduction, does LRP6 belong?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What protein family does LRP6 belong to within cell surface receptors?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What receptor superfamily is the cell surface protein LRP6 a member of?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "661686e4fdcbea915f000052",
+        "original_query": "List of major risks of intrauterine device.",
+        "expanded_queries": [
+            {
+                "query": "Major complications and adverse effects of IUD insertion.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "List of major complications of IUDs.",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "List of major risks of intrauterine device and potential side effects.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "List of major risks of intrauterine device including pelvic inflammatory disease.",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 8.6
+            }
+        ]
+    },
+    {
+        "query_id": "66301e04187cba990d000027",
+        "original_query": "What are episignatures?",
+        "expanded_queries": [
+            {
+                "query": "What are episignatures?",
+                "strategy": "reference query\",",
+                "relevance_score": 10.0
+            },
+            {
+                "query": "What are episignatures [conservative synonym 1]?",
+                "strategy": "reference-based synonym replacement v1\",",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are episignatures [comprehensive synonym 1] and [comprehensive synonym 2]?",
+                "strategy": "reference-based synonym replacement v2\",",
+                "relevance_score": 8.5
+            },
+            {
+                "query": "What are episignatures and [targeted concept 1]?",
+                "strategy": "reference-guided term addition v1\",",
+                "relevance_score": 8.0
+            }
+        ]
+    },
+    {
+        "query_id": "66215690b9f8b89d7e00000a",
+        "original_query": "Is chemotherapy an effective treatment for patients with advance colorectal cancer and poor performance status (ECOG/PS >1)",
+        "expanded_queries": [
+            {
+                "query": "What is the efficacy of chemotherapy in patients with advanced colorectal cancer and poor performance status (ECOG/PS >1), considering response rates, common side effects, and overall survival?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Assess the effectiveness of systemic cytotoxic agents for advanced colon malignancy with poor functional status (ECOG/PS >1), including objective response, adverse events, and progression-free survival.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What is the efficacy of chemotherapy in patients with advanced colorectal cancer and poor performance status (ECOG/PS >1), considering response rates, common side effects, and quality of life?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Evaluate the therapeutic benefit of systemic chemotherapy for individuals with advanced colon adenocarcinoma and poor functional capacity (ECOG/PS >1), focusing on objective response rates and prevalent toxicities.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "663027bb187cba990d000033",
+        "original_query": "How does Pamrevlumab work?",
+        "expanded_queries": [
+            {
+                "query": "What is the mechanism of action of Pamrevlumab?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the molecular target of Pamrevlumab and how does it function?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "How does Pamrevlumab, an antibody therapeutic, exert its effects at a cellular level?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "How does Pamrevlumab work in inhibiting specific cellular pathways?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "662fbec6187cba990d00000f",
+        "original_query": "What are the clinical indication for Transarterial Chemoembolization (TACE) in liver metastasis for colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "What are the clinical indications for Transarterial Chemoembolization (TACE) in hepatic metastases for colorectal malignancy?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the clinical indications for Transarterial Chemoembolization (TACE) in unresectable liver metastasis from colorectal cancer?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the clinical indications for Transarterial Chemoembolization (TACE) in liver metastasis for colorectal cancer, considering tumor burden and liver function?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the clinical indications for Transarterial Chemoembolization (TACE) in liver metastases, specifically for unresectable colorectal adenocarcinoma?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "663014c8187cba990d000020",
+        "original_query": "What is Alzheimer's disease?",
+        "expanded_queries": [
+            {
+                "query": "What is Alzheimer's disease, a neurodegenerative condition characterized by amyloid plaques and cognitive impairment?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is Alzheimer's disease and its relation to tau tangles and cognitive decline?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Define Alzheimer's pathology and its characteristic dementia.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What is the neurodegenerative disorder Alzheimer's?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "662fbfc4187cba990d000010",
+        "original_query": "Is short-course radiation therapy a cost-effective therapy in the neoadjuvant treatment of locally advanced rectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Is short-course radiation therapy a cost-effective therapy in the neoadjuvant treatment of locally advanced rectal cancer, including overall survival outcomes?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.7
+            },
+            {
+                "query": "Is short-course radiation therapy a cost-effective therapy in the neoadjuvant treatment of locally advanced rectal cancer, specifically considering tumor regression rates?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Evaluate the cost-effectiveness of neoadjuvant short-course radiation therapy for locally advanced rectal cancer in comparison to long-course radiotherapy, focusing on patient-reported outcomes.",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What is the cost-effectiveness of short-course radiation therapy, a component of neoadjuvant treatment, for locally advanced rectal cancer, and its impact on TME clearance?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "66301f5a187cba990d000028",
+        "original_query": "Are there any episignatures for Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What are the epigenetic signatures and transcriptomic profiles for Duchenne Muscular Dystrophy, a progressive myopathy, and their clinical utility in patient stratification?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the molecular signatures for Duchenne Muscular Dystrophy, a progressive myopathy, and their clinical utility in early diagnosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "What are the transcriptomic signatures for Duchenne Muscular Dystrophy, a degenerative muscle disease, and their clinical applications?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 8.8
+            },
+            {
+                "query": "What are the molecular signatures for Duchenne Muscular Dystrophy, a progressive myopathy, considering its impact on cardiac function, and their clinical utility?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "6621506cb9f8b89d7e000007",
+        "original_query": "What are the minimum molecular determinations necessary for the initial treatment of advanced colorectal cancer in clinical practice?",
+        "expanded_queries": [
+            {
+                "query": "What are the minimum molecular determinations necessary for the initial treatment of advanced colorectal cancer in clinical practice, including predictive biomarkers for targeted therapies, such as KRAS and BRAF mutations?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the minimum molecular determinations necessary for the initial treatment of advanced colorectal cancer in clinical practice, including predictive biomarkers for targeted therapies, and considerations for microsatellite instability status?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the minimum molecular determinations necessary for the initial treatment of advanced colorectal cancer in clinical practice, including predictive biomarkers for targeted therapies and assessment of tumor mutational burden?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the fundamental genomic assessments needed for the frontline therapy of stage IV colorectal carcinoma, encompassing predictive indicators for personalized treatments?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66301c47187cba990d000025",
+        "original_query": "What are the most common issues that need to be addressed in adults with Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What are the principal concerns requiring management in adult males with Duchenne Muscular Dystrophy, particularly concerning cardiomyopathy and respiratory function?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the most common issues that need to be addressed in adults with Duchenne Muscular Dystrophy, focusing on quality of life and functional independence?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the most common issues that need to be addressed in adults with Duchenne Muscular Dystrophy, considering respiratory and skeletal manifestations?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the most prevalent concerns requiring management in adult males with Duchenne Muscular Dystrophy?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            }
+        ]
+    },
+    {
+        "query_id": "6621510eb9f8b89d7e000008",
+        "original_query": "What histological features are described in colorectal tumors with BRAF mutation?",
+        "expanded_queries": [
+            {
+                "query": "Describe the histopathological patterns observed in colorectal adenocarcinomas with BRAF gene mutations.",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the characteristic histological features of BRAF-mutated colorectal adenomas and invasive carcinomas?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What microscopic characteristics are associated with colon cancer harboring BRAF alterations?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What specific histological subtypes of colorectal carcinoma are linked to BRAF V600E mutations?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "662e44e9187cba990d00000b",
+        "original_query": "Is vaccination against all arboviruses indicated for pregnant women?",
+        "expanded_queries": [
+            {
+                "query": "Is vaccination against all arboviruses, including flaviviruses, indicated for pregnant women, considering potential fetal complications?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is immunization against arthropod-borne viruses, including flaviviruses such as Japanese encephalitis, recommended for pregnant individuals?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Is prophylaxis via vaccination for all arboviruses, encompassing flaviviruses, recommended for expectant mothers?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Is immunization against all arboviruses, including flaviviruses, indicated for pregnant women?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662fc4b1187cba990d000016",
+        "original_query": "What are the mechanisms of action of regorafenib on tumor cells?",
+        "expanded_queries": [
+            {
+                "query": "What are the receptor tyrosine kinase inhibition mechanisms of regorafenib and their impact on tumor cell proliferation and angiogenesis?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What are the multi-kinase inhibition pathways of regorafenib and their effects on neoplastic cell cycle progression and tumor vascularization?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are the kinase inhibition mechanisms of regorafenib, including VEGFR and PDGFR inhibition, and their impact on tumor cell proliferation?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "What are the kinase inhibition mechanisms of regorafenib and their impact on tumor cell proliferation, considering downstream signaling pathways?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "661d5fe1eac11fad33000024",
+        "original_query": "What are the types of Polycystic Kidney Disease?",
+        "expanded_queries": [
+            {
+                "query": "What are the classifications of Polycystic Renal Disease, including Autosomal Recessive (PKD1, PKD2) and Autosomal Dominant (PKHD1) subtypes?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the classifications of Polycystic Renal Disease, including Autosomal Recessive and Autosomal Dominant subtypes, and their associated genetic mutations?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the classifications of Polycystic Renal Disease, including Autosomal Recessive and Autosomal Dominant subtypes, and their typical clinical manifestations?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the classifications of cystic kidney disease, detailing Autosomal Recessive (ARPKD) and Autosomal Dominant (ADPKD) forms and their underlying renal pathology?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "66214f52b9f8b89d7e000005",
+        "original_query": "Is tumor expression of Topoisomerase I a biomarker of response to irinotecan in colorectal cancer patients therapy?",
+        "expanded_queries": [
+            {
+                "query": "Does the level of Topoisomerase I in cancerous tissue indicate efficacy of irinotecan chemotherapy for colon cancer patients?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is tumor expression of Topoisomerase I a biomarker of response to irinotecan in advanced colorectal cancer patients therapy?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Is tumor expression of Topoisomerase I a biomarker of response to irinotecan in colorectal cancer patients undergoing first-line therapy?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does tumor expression of Topoisomerase I (Topo I) predict irinotecan response in colorectal adenocarcinoma patients receiving palliative therapy?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.3
+            }
+        ]
+    },
+    {
+        "query_id": "662f401b187cba990d00000e",
+        "original_query": "Is Vitamin D deficiency associated with sepsis mortality?",
+        "expanded_queries": [
+            {
+                "query": "Does hypovitaminosis D, a deficiency in calcitriol impacting innate immunity, increase mortality in severe sepsis patients?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Does hypovitaminosis D, affecting neutrophil function within innate immunity, increase mortality in septic shock patients?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Does vitamin D deficiency, impacting T-cell responses in innate immunity, increase mortality in gram-negative sepsis patients?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Does hypovitaminosis D, impacting innate immunity and cytokine storm, increase mortality in septic patients?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.9
+            }
+        ]
+    },
+    {
+        "query_id": "66214b9cb9f8b89d7e000001",
+        "original_query": "Which countries have a higher incidence of colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "In which nations is the occurrence rate of colorectal carcinoma elevated?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "Which countries exhibit a greater prevalence of colon cancer?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "In which nations is the occurrence of colon and rectal malignancies higher, especially among specific demographic groups?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.0
+            },
+            {
+                "query": "Which countries have a higher incidence of lower gastrointestinal tract cancers, specifically colorectal cancer?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.0
+            }
+        ]
+    },
+    {
+        "query_id": "66302978187cba990d000034",
+        "original_query": "What are the primary and secondary endpoints of Pamrevlumab?",
+        "expanded_queries": [
+            {
+                "query": "What are the main and subordinate outcomes for Pamrevlumab?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the primary and secondary endpoints of Pamrevlumab in idiopathic pulmonary fibrosis?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the primary and secondary efficacy endpoints of Pamrevlumab?",
+                "strategy": "reference-evolved combination v2",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What are the principal and auxiliary study objectives of Pamrevlumab?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            }
+        ]
+    },
+    {
+        "query_id": "66099ac8fdcbea915f00001f",
+        "original_query": "What are the mechanisms of secondary resistance to anti-EGFR monoclonal antibodies in colorectal cancer treatment?",
+        "expanded_queries": [
+            {
+                "query": "What are the molecular mechanisms of acquired resistance to anti-EGFR therapies, including cetuximab and panitumumab, in colorectal adenocarcinomas, focusing on bypass signaling pathways, epigenetic alterations, and KRAS/NRAS mutations?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.6
+            },
+            {
+                "query": "What are the molecular mechanisms of treatment resistance to anti-EGFR therapies, like cetuximab and panitumumab, in colorectal adenocarcinomas, with an emphasis on bypass signaling networks and epigenetic modifications?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the molecular mechanisms of acquired resistance to anti-EGFR therapies, including cetuximab and panitumumab, in colorectal adenocarcinomas, focusing on bypass signaling pathways, epigenetic alterations, and the tumor microenvironment?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What are the molecular mechanisms of acquired resistance to EGFR monoclonal antibody therapies, such as cetuximab and panitumumab, in colorectal adenocarcinomas, focusing on bypass signaling pathways, epigenetic alterations, and genomic instability?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "661d19d5eac11fad33000007",
+        "original_query": "Can the neonatal Pediatric Sepsis Biomarker Risk Model (nPERSEVERE) accurately predict mortality in neonatal sepsis?",
+        "expanded_queries": [
+            {
+                "query": "Can the neonatal Pediatric Sepsis Biomarker Risk Model (nPERSEVERE) accurately predict mortality in neonatal sepsis, considering specific inflammatory markers?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Can the neonatal Pediatric Sepsis Biomarker Risk Model (nPERSEVERE) accurately predict mortality in neonatal sepsis, particularly in premature infants?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "Assessing the predictive accuracy of the nPERSEVERE risk model for mortality in infantile sepsis, focusing on its utility in high-risk neonates.",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "Can the neonatal Pediatric Sepsis Biomarker Risk Model (nPERSEVERE) reliably forecast lethality in infantile sepsis?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.5
+            }
+        ]
+    },
+    {
+        "query_id": "662fc0bc187cba990d000011",
+        "original_query": "Can calcium dietary supplementation reduce the risk of colorectal cancer?",
+        "expanded_queries": [
+            {
+                "query": "Does dietary calcium supplementation reduce the risk of colorectal neoplasia?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "Does oral calcium consumption mitigate the occurrence of colonic malignancies?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.1
+            },
+            {
+                "query": "Does calcium supplementation mitigate colonic adenoma risk and influence inflammatory markers?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 8.9
+            },
+            {
+                "query": "Does dietary calcium intake lower the incidence of lower gastrointestinal tract cancer?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 8.5
+            }
+        ]
+    },
+    {
+        "query_id": "66300ee7187cba990d00001c",
+        "original_query": "What is the prevalence of intellectual developmental disorders in Duchenne Muscular Dystrophy?",
+        "expanded_queries": [
+            {
+                "query": "What is the prevalence of cognitive impairment in Duchenne Muscular Dystrophy, examining neurological deficits including executive function deficits?",
+                "strategy": "reference-guided term addition v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What is the prevalence of cognitive impairment, specifically developmental delays, in Duchenne Muscular Dystrophy, examining neurological deficits?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.2
+            },
+            {
+                "query": "What is the prevalence of intellectual disability in Duchenne Muscular Dystrophy, examining neurological deficits?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 8.7
+            },
+            {
+                "query": "What is the prevalence of cognitive impairment in Duchenne Muscular Dystrophy, examining neurological deficits and potential impact on quality of life?",
+                "strategy": "reference-guided term addition v2",
+                "relevance_score": 8.8
+            }
+        ]
+    },
+    {
+        "query_id": "660999bffdcbea915f00001b",
+        "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+        "expanded_queries": [
+            {
+                "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+                "strategy": "reference-based synonym replacement v2",
+                "relevance_score": 9.5
+            },
+            {
+                "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what are its effects on adenomatous polyps (a sub-type of adenomas)?",
+                "strategy": "reference-evolved combination v1",
+                "relevance_score": 9.4
+            },
+            {
+                "query": "What is the indication for acetylsalicylic acid therapy in the prevention of colonic adenomas?",
+                "strategy": "reference-based synonym replacement v1",
+                "relevance_score": 9.3
+            },
+            {
+                "query": "What are the indications for acetylsalicylic acid in the chemoprevention of colonic adenomas, particularly in individuals with a history of polyposis?",
+                "strategy": "reference-evolved combination v3",
+                "relevance_score": 9.2
+            }
+        ]
+    }
+]

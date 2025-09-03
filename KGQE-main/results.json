@@ -1,0 +1,625 @@
+{
+  "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+  "total_rounds": 3,
+  "best_round": 2,
+  "iteration_history": [
+    {
+      "round": 1,
+      "input_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+      "reference_query": "",
+      "pipeline_result": {
+        "entity_linking": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+          "entities": [],
+          "entity_count": 0,
+          "extraction_method": "pattern_matching"
+        },
+        "entity_expansion": {
+          "original_query_concepts": [],
+          "synonym_expansion": [],
+          "hierarchical_expansion": [],
+          "relational_path_expansion": [],
+          "expansion_statistics": {
+            "original_count": 0,
+            "synonym_count": 0,
+            "hierarchical_count": 0,
+            "relational_path_count": 0,
+            "total_expanded_count": 0
+          },
+          "expansion_method": "umls_local_db",
+          "umls_db_available": true,
+          "timestamp": "2025-09-01T16:45:00.676252"
+        },
+        "query_generation": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+          "expanded_entities": [],
+          "generated_queries": [
+            {
+              "strategy": "reference query",
+              "query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v1",
+              "query": "Is therapy with aspirin indicated to prevent adenomatous polyps in the colon?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v2",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?"
+            },
+            {
+              "strategy": "reference-guided term addition v1",
+              "query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas in patients with Lynch syndrome?"
+            },
+            {
+              "strategy": "reference-guided term addition v2",
+              "query": "What is the role of acetyl salicylic acid in preventing the recurrence of colorectal adenomas in patients undergoing polypectomy?"
+            },
+            {
+              "strategy": "reference-evolved combination v1",
+              "query": "Is treatment with acetyl salicylic acid indicated to prevent benign neoplasms of the colon, specifically adenomatous polyps?"
+            },
+            {
+              "strategy": "reference-evolved combination v2",
+              "query": "What is the efficacy of acetyl salicylic acid in reducing the incidence of colorectal adenomas and associated dysplasia?"
+            },
+            {
+              "strategy": "reference-evolved combination v3",
+              "query": "Is low-dose aspirin therapy indicated for the chemoprevention of colonic adenomatous polyps in individuals with a history of colorectal cancer?"
+            }
+          ],
+          "query_count": 8,
+          "entity_analysis": {
+            "symptoms": [],
+            "conditions": [],
+            "treatments": [],
+            "anatomy": [],
+            "other": []
+          },
+          "umls_entities_count": 0,
+          "fallback_entities_count": 0,
+          "umls_coverage": 0
+        },
+        "semantic_evaluation": {
+          "evaluation_results": [
+            {
+              "query": "Is therapy with aspirin indicated to prevent adenomatous polyps in the colon?",
+              "strategy": "reference-based synonym replacement v1",
+              "relevance_score": 9.3,
+              "semantic_similarity": 9.5,
+              "concept_coverage": 9.2,
+              "query_specificity": 9.0,
+              "reasoning": "Very high semantic similarity due to direct synonym replacement ('treatment' to 'therapy', 'acetyl salicylic acid' to 'aspirin', 'colorectal adenomas' to 'adenomatous polyps in the colon'). Covers all core concepts. High specificity as it maintains the original intent clearly."
+            },
+            {
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+              "strategy": "reference-based synonym replacement v2",
+              "relevance_score": 9.5,
+              "semantic_similarity": 9.8,
+              "concept_coverage": 9.5,
+              "query_specificity": 9.2,
+              "reasoning": "Excellent semantic similarity, using 'indication' and 'chemoprevention' which are precise medical terms related to the original query. 'Aspirin therapy' and 'colonic adenomas' are direct synonyms. High concept coverage and very high specificity, framing the question in a clinically relevant context."
+            },
+            {
+              "query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas in patients with Lynch syndrome?",
+              "strategy": "reference-guided term addition v1",
+              "relevance_score": 7.8,
+              "semantic_similarity": 8.5,
+              "concept_coverage": 8.0,
+              "query_specificity": 7.0,
+              "reasoning": "Good semantic similarity with synonym replacement. However, adding 'patients with Lynch syndrome' narrows the scope significantly, making it less of a direct answer to the general original query. Concept coverage is good but focused on a specific sub-population. Specificity is high for the sub-population but potentially too narrow for the original broad question."
+            },
+            {
+              "query": "What is the role of acetyl salicylic acid in preventing the recurrence of colorectal adenomas in patients undergoing polypectomy?",
+              "strategy": "reference-guided term addition v2",
+              "relevance_score": 8.3,
+              "semantic_similarity": 8.8,
+              "concept_coverage": 9.0,
+              "query_specificity": 7.5,
+              "reasoning": "High semantic similarity. 'Role of acetyl salicylic acid' is a good way to frame the question. 'Preventing the recurrence of colorectal adenomas' is a related but slightly different concept than preventing initial adenomas. Adding 'patients undergoing polypectomy' introduces a specific context. Good concept coverage, but specificity is reduced by focusing on recurrence and post-polypectomy patients."
+            },
+            {
+              "query": "Is treatment with acetyl salicylic acid indicated to prevent benign neoplasms of the colon, specifically adenomatous polyps?",
+              "strategy": "reference-evolved combination v1",
+              "relevance_score": 9.0,
+              "semantic_similarity": 9.0,
+              "concept_coverage": 9.5,
+              "query_specificity": 8.5,
+              "reasoning": "High semantic similarity. 'Benign neoplasms of the colon' is a broader category but directly relevant. Explicitly mentioning 'adenomatous polyps' clarifies the intent. Covers core concepts well and maintains good specificity by reinforcing the target lesion."
+            },
+            {
+              "query": "What is the efficacy of acetyl salicylic acid in reducing the incidence of colorectal adenomas and associated dysplasia?",
+              "strategy": "reference-evolved combination v2",
+              "relevance_score": 8.8,
+              "semantic_similarity": 9.2,
+              "concept_coverage": 9.8,
+              "query_specificity": 8.0,
+              "reasoning": "High semantic similarity. 'Efficacy' and 'reducing the incidence' are strong terms. 'Associated dysplasia' adds a relevant, related concept. Covers core concepts and introduces a valuable related aspect (dysplasia). Specificity is good but broadened slightly by focusing on incidence reduction and dysplasia."
+            },
+            {
+              "query": "Is low-dose aspirin therapy indicated for the chemoprevention of colonic adenomatous polyps in individuals with a history of colorectal cancer?",
+              "strategy": "reference-evolved combination v3",
+              "relevance_score": 8.7,
+              "semantic_similarity": 9.3,
+              "concept_coverage": 9.6,
+              "query_specificity": 7.8,
+              "reasoning": "High semantic similarity with 'low-dose aspirin' and 'chemoprevention'. 'Colonic adenomatous polyps' is a good synonym. The addition of 'individuals with a history of colorectal cancer' significantly narrows the scope, making it a specialized case of the original query. Good concept coverage, but specificity is reduced for the general population."
+            }
+          ],
+          "total_evaluated": 7
+        },
+        "best_4_queries": [
+          {
+            "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+            "strategy": "reference-based synonym replacement v2",
+            "relevance_score": 9.5
+          },
+          {
+            "query": "Is therapy with aspirin indicated to prevent adenomatous polyps in the colon?",
+            "strategy": "reference-based synonym replacement v1",
+            "relevance_score": 9.3
+          },
+          {
+            "query": "Is treatment with acetyl salicylic acid indicated to prevent benign neoplasms of the colon, specifically adenomatous polyps?",
+            "strategy": "reference-evolved combination v1",
+            "relevance_score": 9.0
+          },
+          {
+            "query": "What is the efficacy of acetyl salicylic acid in reducing the incidence of colorectal adenomas and associated dysplasia?",
+            "strategy": "reference-evolved combination v2",
+            "relevance_score": 8.8
+          }
+        ]
+      },
+      "best_query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+      "average_score": 9.15,
+      "top_4_scores": [
+        9.5,
+        9.3,
+        9.0,
+        8.8
+      ]
+    },
+    {
+      "round": 2,
+      "input_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas? What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+      "reference_query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+      "pipeline_result": {
+        "entity_linking": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas? What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?",
+          "entities": [
+            {
+              "text": "aspirin",
+              "label": "MEDICATIONS",
+              "start_char": 109,
+              "end_char": 116,
+              "cuis": [
+                {
+                  "cui": "C1946408",
+                  "score": 0.8
+                }
+              ]
+            }
+          ],
+          "entity_count": 1,
+          "extraction_method": "pattern_matching"
+        },
+        "entity_expansion": {
+          "original_query_concepts": [
+            {
+              "cui": "C1946408",
+              "text": "aspirin",
+              "relation_type": "original",
+              "expansion_type": "original_query_concepts",
+              "source": "query"
+            }
+          ],
+          "synonym_expansion": [],
+          "hierarchical_expansion": [],
+          "relational_path_expansion": [],
+          "expansion_statistics": {
+            "original_count": 1,
+            "synonym_count": 0,
+            "hierarchical_count": 0,
+            "relational_path_count": 0,
+            "total_expanded_count": 1
+          },
+          "expansion_method": "umls_local_db",
+          "umls_db_available": true,
+          "timestamp": "2025-09-01T16:45:09.605598"
+        },
+        "query_generation": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+          "expanded_entities": [
+            {
+              "cui": "C1946408",
+              "text": "aspirin",
+              "relation_type": "original",
+              "expansion_type": "original_query_concepts",
+              "source": "query"
+            }
+          ],
+          "generated_queries": [
+            {
+              "strategy": "reference query",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v1",
+              "query": "What is the indication for acetylsalicylic acid therapy in the prevention of colonic adenomas?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v2",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?"
+            },
+            {
+              "strategy": "reference-guided term addition v1",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas with a focus on risk stratification?"
+            },
+            {
+              "strategy": "reference-guided term addition v2",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, considering potential cardiovascular benefits?"
+            },
+            {
+              "strategy": "reference-evolved combination v1",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what are its effects on adenomatous polyps (a sub-type of adenomas)?"
+            },
+            {
+              "strategy": "reference-evolved combination v2",
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what is its impact on the development of gastrointestinal neoplasms?"
+            },
+            {
+              "strategy": "reference-evolved combination v3",
+              "query": "What are the indications for acetylsalicylic acid in the chemoprevention of colonic adenomas, particularly in individuals with a history of polyposis?"
+            }
+          ],
+          "query_count": 8,
+          "entity_analysis": {
+            "symptoms": [],
+            "conditions": [],
+            "treatments": [],
+            "anatomy": [],
+            "other": [
+              "aspirin"
+            ]
+          },
+          "umls_entities_count": 0,
+          "fallback_entities_count": 0,
+          "umls_coverage": 0.0
+        },
+        "semantic_evaluation": {
+          "evaluation_results": [
+            {
+              "query": "What is the indication for acetylsalicylic acid therapy in the prevention of colonic adenomas?",
+              "strategy": "reference-based synonym replacement v1",
+              "relevance_score": 9.3,
+              "semantic_similarity": 9.5,
+              "concept_coverage": 9.0,
+              "query_specificity": 9.2,
+              "reasoning": "Very high semantic similarity, directly replacing 'acetyl salicylic acid' with its common name and 'colorectal adenomas' with 'colonic adenomas', which is a highly relevant synonym in this context. Concept coverage is excellent, retaining all core concepts. High specificity and clarity."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+              "strategy": "reference-based synonym replacement v2",
+              "relevance_score": 9.5,
+              "semantic_similarity": 9.6,
+              "concept_coverage": 9.8,
+              "query_specificity": 9.0,
+              "reasoning": "Excellent semantic similarity by using 'low-dose aspirin' which is a common and relevant form of acetyl salicylic acid for this purpose, and adding 'polyps' which are closely related to adenomas. Comprehensive concept coverage and high specificity."
+            },
+            {
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas with a focus on risk stratification?",
+              "strategy": "reference-guided term addition v1",
+              "relevance_score": 9.3,
+              "semantic_similarity": 9.3,
+              "concept_coverage": 9.5,
+              "query_specificity": 8.5,
+              "reasoning": "High semantic similarity by using 'aspirin therapy' and 'chemoprevention'. The addition of 'risk stratification' is a valuable enhancement, increasing concept coverage and providing a more nuanced query. Specificity is good, but the added concept makes it slightly broader than the original."
+            },
+            {
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, considering potential cardiovascular benefits?",
+              "strategy": "reference-guided term addition v2",
+              "relevance_score": 8.9,
+              "semantic_similarity": 9.0,
+              "concept_coverage": 9.2,
+              "query_specificity": 8.0,
+              "reasoning": "Good semantic similarity with 'aspirin therapy' and 'chemoprevention'. The inclusion of 'cardiovascular benefits' adds a related concept that might be relevant in the broader context of aspirin use, but it slightly dilutes the primary focus on adenoma prevention, leading to a slight decrease in specificity."
+            },
+            {
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what are its effects on adenomatous polyps (a sub-type of adenomas)?",
+              "strategy": "reference-evolved combination v1",
+              "relevance_score": 9.4,
+              "semantic_similarity": 9.4,
+              "concept_coverage": 9.6,
+              "query_specificity": 8.8,
+              "reasoning": "Very high semantic similarity. It clarifies 'colonic adenomas' and explicitly mentions 'adenomatous polyps' as a subtype, enhancing concept coverage and precision. This makes the query more specific about the nature of the lesions."
+            },
+            {
+              "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what is its impact on the development of gastrointestinal neoplasms?",
+              "strategy": "reference-evolved combination v2",
+              "relevance_score": 8.5,
+              "semantic_similarity": 8.8,
+              "concept_coverage": 9.0,
+              "query_specificity": 7.5,
+              "reasoning": "Good semantic similarity. 'Gastrointestinal neoplasms' is a broader term than 'colorectal adenomas', which decreases specificity. While it covers a related area, it moves away from the precise focus of the original query, impacting overall relevance."
+            },
+            {
+              "query": "What are the indications for acetylsalicylic acid in the chemoprevention of colonic adenomas, particularly in individuals with a history of polyposis?",
+              "strategy": "reference-evolved combination v3",
+              "relevance_score": 9.2,
+              "semantic_similarity": 9.2,
+              "concept_coverage": 9.4,
+              "query_specificity": 8.7,
+              "reasoning": "High semantic similarity. Using 'acetylsalicylic acid' and 'chemoprevention' and 'colonic adenomas' is excellent. Adding 'individuals with a history of polyposis' adds a relevant population characteristic, increasing concept coverage and specificity for a particular patient group."
+            }
+          ],
+          "total_evaluated": 7
+        },
+        "best_4_queries": [
+          {
+            "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+            "strategy": "reference-based synonym replacement v2",
+            "relevance_score": 9.5
+          },
+          {
+            "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what are its effects on adenomatous polyps (a sub-type of adenomas)?",
+            "strategy": "reference-evolved combination v1",
+            "relevance_score": 9.4
+          },
+          {
+            "query": "What is the indication for acetylsalicylic acid therapy in the prevention of colonic adenomas?",
+            "strategy": "reference-based synonym replacement v1",
+            "relevance_score": 9.3
+          },
+          {
+            "query": "What are the indications for acetylsalicylic acid in the chemoprevention of colonic adenomas, particularly in individuals with a history of polyposis?",
+            "strategy": "reference-evolved combination v3",
+            "relevance_score": 9.2
+          }
+        ]
+      },
+      "best_query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+      "average_score": 9.35,
+      "top_4_scores": [
+        9.5,
+        9.4,
+        9.3,
+        9.2
+      ]
+    },
+    {
+      "round": 3,
+      "input_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas? What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+      "reference_query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+      "pipeline_result": {
+        "entity_linking": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas? What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+          "entities": [
+            {
+              "text": "aspirin",
+              "label": "MEDICATIONS",
+              "start_char": 132,
+              "end_char": 139,
+              "cuis": [
+                {
+                  "cui": "C1946408",
+                  "score": 0.8
+                }
+              ]
+            }
+          ],
+          "entity_count": 1,
+          "extraction_method": "pattern_matching"
+        },
+        "entity_expansion": {
+          "original_query_concepts": [
+            {
+              "cui": "C1946408",
+              "text": "aspirin",
+              "relation_type": "original",
+              "expansion_type": "original_query_concepts",
+              "source": "query"
+            }
+          ],
+          "synonym_expansion": [],
+          "hierarchical_expansion": [],
+          "relational_path_expansion": [],
+          "expansion_statistics": {
+            "original_count": 1,
+            "synonym_count": 0,
+            "hierarchical_count": 0,
+            "relational_path_count": 0,
+            "total_expanded_count": 1
+          },
+          "expansion_method": "umls_local_db",
+          "umls_db_available": true,
+          "timestamp": "2025-09-01T16:45:16.947719"
+        },
+        "query_generation": {
+          "original_query": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?",
+          "expanded_entities": [
+            {
+              "cui": "C1946408",
+              "text": "aspirin",
+              "relation_type": "original",
+              "expansion_type": "original_query_concepts",
+              "source": "query"
+            }
+          ],
+          "generated_queries": [
+            {
+              "strategy": "reference query",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v1",
+              "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in the chemoprevention of colorectal adenomas and polyps?"
+            },
+            {
+              "strategy": "reference-based synonym replacement v2",
+              "query": "What are the clinical uses for low-dose aspirin in preventing colorectal adenomas, polyps, and sessile serrated lesions?"
+            },
+            {
+              "strategy": "reference-guided term addition v1",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, specifically focusing on COX-2 inhibition?"
+            },
+            {
+              "strategy": "reference-guided term addition v2",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, considering its role in inflammatory pathways?"
+            },
+            {
+              "strategy": "reference-evolved combination v1",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, including its effect on serrated pathway polyps?"
+            },
+            {
+              "strategy": "reference-evolved combination v2",
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, and what are the associated gastrointestinal side effects?"
+            },
+            {
+              "strategy": "reference-evolved combination v3",
+              "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in preventing colorectal adenomas and polyps, particularly in patients with a history of dysplasia?"
+            }
+          ],
+          "query_count": 8,
+          "entity_analysis": {
+            "symptoms": [],
+            "conditions": [],
+            "treatments": [],
+            "anatomy": [],
+            "other": [
+              "aspirin"
+            ]
+          },
+          "umls_entities_count": 0,
+          "fallback_entities_count": 0,
+          "umls_coverage": 0.0
+        },
+        "semantic_evaluation": {
+          "evaluation_results": [
+            {
+              "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in the chemoprevention of colorectal adenomas and polyps?",
+              "strategy": "reference-based synonym replacement v1",
+              "relevance_score": 9.3,
+              "semantic_similarity": 9.5,
+              "concept_coverage": 9.0,
+              "query_specificity": 8.5,
+              "reasoning": "Very high semantic similarity, directly addressing the original query by replacing 'acetyl salicylic acid' with 'low-dose acetylsalicylic acid' and specifying 'chemoprevention' and 'colorectal adenomas and polyps'. Concept coverage is excellent, including the core concepts and adding relevant synonyms. High specificity is maintained."
+            },
+            {
+              "query": "What are the clinical uses for low-dose aspirin in preventing colorectal adenomas, polyps, and sessile serrated lesions?",
+              "strategy": "reference-based synonym replacement v2",
+              "relevance_score": 9.5,
+              "semantic_similarity": 9.5,
+              "concept_coverage": 9.5,
+              "query_specificity": 9.0,
+              "reasoning": "Excellent semantic similarity, using a common synonym 'low-dose aspirin' and broadening 'colorectal adenomas' to include 'polyps and sessile serrated lesions', which are highly relevant. High concept coverage due to the inclusion of related terms. Very high specificity."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, specifically focusing on COX-2 inhibition?",
+              "strategy": "reference-guided term addition v1",
+              "relevance_score": 8.8,
+              "semantic_similarity": 9.0,
+              "concept_coverage": 9.2,
+              "query_specificity": 8.0,
+              "reasoning": "High semantic similarity. Introduces 'COX-2 inhibition', which is a known mechanism of action for aspirin in this context. This adds valuable mechanistic information, enhancing concept coverage. Specificity is good, but the addition of a specific pathway mechanism makes it slightly less broad than the original query."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, considering its role in inflammatory pathways?",
+              "strategy": "reference-guided term addition v2",
+              "relevance_score": 8.9,
+              "semantic_similarity": 8.8,
+              "concept_coverage": 9.2,
+              "query_specificity": 8.2,
+              "reasoning": "Good semantic similarity. The addition of 'inflammatory pathways' is relevant to aspirin's mechanism of action in chemoprevention. This improves concept coverage by contextualizing the drug's effect. Specificity is maintained at a good level."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, including its effect on serrated pathway polyps?",
+              "strategy": "reference-evolved combination v1",
+              "relevance_score": 9.3,
+              "semantic_similarity": 9.2,
+              "concept_coverage": 9.5,
+              "query_specificity": 8.5,
+              "reasoning": "Very high semantic similarity. Combines elements from previous candidates and specifically includes 'serrated pathway polyps', which is a crucial detail related to colorectal polyp types and aspirin's role. Excellent concept coverage with strong relevance."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, and what are the associated gastrointestinal side effects?",
+              "strategy": "reference-evolved combination v2",
+              "relevance_score": 8.2,
+              "semantic_similarity": 8.5,
+              "concept_coverage": 9.0,
+              "query_specificity": 7.0,
+              "reasoning": "Good semantic similarity. While it retains the core intent, adding 'gastrointestinal side effects' broadens the scope beyond the original query's focus on indications for prevention. This reduces specificity but increases concept coverage by considering a crucial aspect of treatment. The primary focus shifts slightly."
+            },
+            {
+              "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in preventing colorectal adenomas and polyps, particularly in patients with a history of dysplasia?",
+              "strategy": "reference-evolved combination v3",
+              "relevance_score": 9.2,
+              "semantic_similarity": 9.0,
+              "concept_coverage": 9.3,
+              "query_specificity": 8.8,
+              "reasoning": "High semantic similarity. The addition of 'patients with a history of dysplasia' adds a relevant patient sub-population and context, enhancing the specificity and clinical relevance. Concept coverage is strong by including this important factor."
+            }
+          ],
+          "total_evaluated": 7
+        },
+        "best_4_queries": [
+          {
+            "query": "What are the clinical uses for low-dose aspirin in preventing colorectal adenomas, polyps, and sessile serrated lesions?",
+            "strategy": "reference-based synonym replacement v2",
+            "relevance_score": 9.5
+          },
+          {
+            "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps, including its effect on serrated pathway polyps?",
+            "strategy": "reference-evolved combination v1",
+            "relevance_score": 9.3
+          },
+          {
+            "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in the chemoprevention of colorectal adenomas and polyps?",
+            "strategy": "reference-based synonym replacement v1",
+            "relevance_score": 9.3
+          },
+          {
+            "query": "What are the therapeutic indications for low-dose acetylsalicylic acid in preventing colorectal adenomas and polyps, particularly in patients with a history of dysplasia?",
+            "strategy": "reference-evolved combination v3",
+            "relevance_score": 9.2
+          }
+        ]
+      },
+      "best_query": "What are the clinical uses for low-dose aspirin in preventing colorectal adenomas, polyps, and sessile serrated lesions?",
+      "average_score": 9.325,
+      "top_4_scores": [
+        9.5,
+        9.3,
+        9.3,
+        9.2
+      ]
+    }
+  ],
+  "final_best_queries": [
+    {
+      "query": "What are the therapeutic indications for low-dose aspirin in the chemoprevention of colorectal adenomas and polyps?",
+      "strategy": "reference-based synonym replacement v2",
+      "relevance_score": 9.5
+    },
+    {
+      "query": "What is the indication for aspirin therapy in the chemoprevention of colonic adenomas, and what are its effects on adenomatous polyps (a sub-type of adenomas)?",
+      "strategy": "reference-evolved combination v1",
+      "relevance_score": 9.4
+    },
+    {
+      "query": "What is the indication for acetylsalicylic acid therapy in the prevention of colonic adenomas?",
+      "strategy": "reference-based synonym replacement v1",
+      "relevance_score": 9.3
+    },
+    {
+      "query": "What are the indications for acetylsalicylic acid in the chemoprevention of colonic adenomas, particularly in individuals with a history of polyposis?",
+      "strategy": "reference-evolved combination v3",
+      "relevance_score": 9.2
+    }
+  ],
+  "optimization_summary": {
+    "initial_score": 9.15,
+    "final_score": 9.35,
+    "improvement": 0.1999999999999993,
+    "convergence_round": 2
+  }
+}
